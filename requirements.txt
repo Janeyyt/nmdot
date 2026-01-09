@@ -1,0 +1,12 @@
+fuzzywuzzy
+thefuzz
+geopandas
+jupyterlab
+scikit-learn
+numpy
+openpyxl
+pandas
+statsmodels
+stargazer
+seaborn
+matplotlib
