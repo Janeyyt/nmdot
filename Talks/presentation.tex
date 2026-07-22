@@ -1,0 +1,381 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{default}
+\usecolortheme{dove}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{itemize items}[circle]
+
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{hyperref}
+
+\title{Who Should Pay for the Roads?}
+\subtitle{Distributional Burden and Public Support\\for Transportation Funding Alternatives}
+\author{Yuting Yang, Jisub Seong, Michael Morrison,\\Kwaku Boakye, Daye Kwon}
+\institute{UNM Economics \& NMDOT \& EDD}
+\date{Coauthor Discussion --- \today}
+
+\begin{document}
+
+% ============================================================
+\begin{frame}
+\titlepage
+\end{frame}
+
+% ============================================================
+\begin{frame}{What This Paper Does}
+\begin{enumerate}
+    \item \textbf{Survey}: 1,024 NM residents rate 13 transportation funding policies
+    \begin{itemize}
+        \item Best-Worst Scaling (BWS) + 5-point Likert
+    \end{itemize}
+    \vspace{0.3em}
+    \item \textbf{Microsimulate}: Estimate who bears the cost of each policy
+    \begin{itemize}
+        \item Three dimensions: income, rural/urban, EV ownership
+        \item NHTS 2022 Mountain Division for income \& rural; survey + policy parameters for EV
+    \end{itemize}
+    \vspace{0.3em}
+    \item \textbf{Test}: Does a respondent's estimated cost burden predict their support?
+    \vspace{0.3em}
+    \item \textbf{Revenue}: 10-year NPV projections for each policy
+    \begin{itemize}
+        \item Portfolio analysis: which combinations meet funding targets?
+    \end{itemize}
+\end{enumerate}
+\end{frame}
+
+% ============================================================
+\begin{frame}{The 13 Policies}
+\footnotesize
+\begin{tabular}{ll}
+\toprule
+\textit{Traditional} & \textit{Green} \\
+\midrule
+Fuel Tax Increase (+5\textcent/gal) & Carbon Offset Fuel Tax \\
+Increased Registration Fees (+\$25) & Emission-Based Registration Fees \\
+Infrastructure Bonds (\$300M) & Green Bonds (\$250M) \\
+Weight-Distance Tax (+20\%) & \\
+\midrule
+\textit{EV-specific} & \textit{Other} \\
+\midrule
+Clean Car Tax Credit (\$3,000) & Delivery Surcharge \\
+EV Electricity Tax (2\textcent/kWh) & Express Toll Lanes \\
+EV Registration Fees (\$100/yr) & Mileage-Based User Fee (1.5\textcent/mi) \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.5em}
+Each policy has a short description in the survey instrument.\\
+Categories used for subsample analysis.
+\end{frame}
+
+% ============================================================
+\begin{frame}{Survey Results: Policy Rankings}
+\centering
+\includegraphics[width=0.82\textwidth]{../Paper/Figures/fig_bws_rankings.pdf}
+\end{frame}
+
+% ============================================================
+\begin{frame}{Survey Results: Likert Distribution}
+\centering
+\includegraphics[width=0.88\textwidth]{../Paper/Figures/fig_likert_distribution.pdf}
+\end{frame}
+
+% ============================================================
+\begin{frame}{Survey Results: Preferences by Subgroup}
+\centering
+\includegraphics[width=0.95\textwidth]{../Paper/Figures/fig_bws_by_subgroup.pdf}
+\end{frame}
+
+% ============================================================
+\begin{frame}{Burden Estimation: Income Channel}
+\textbf{Source:} 2022 NHTS Mountain Division (304 HH, 605 vehicles)\\
+\textbf{Method:} Compute annual \$ cost per household $\to$ express as \% of income $\to$ take medians within each income group $\to$ normalize to $[-1, +1]$
+
+\vspace{0.5em}
+\footnotesize
+\begin{tabular}{l cccc | cc}
+\toprule
+ & \multicolumn{4}{c|}{Raw (\% of income)} & \multicolumn{2}{c}{Normalized} \\
+Policy & $<$\$35k & \$35--75k & \$75--150k & \$150k+ & $<$\$35k & \$150k+ \\
+\midrule
+Mileage fee & 0.556 & 0.273 & 0.160 & 0.120 & $+$1.00 & $-$1.00 \\
+Weight-dist. tax & 0.222 & 0.091 & 0.044 & 0.025 & $+$1.00 & $-$1.00 \\
+Emission reg. & 0.200 & 0.009 & 0.000 & 0.000 & $+$1.00 & $-$1.00 \\
+Fuel tax & 0.083 & 0.042 & 0.021 & 0.016 & $+$1.00 & $-$1.00 \\
+Delivery surch. & 0.031 & 0.013 & 0.006 & 0.004 & $+$1.00 & $-$1.00 \\
+Bonds, EV policies & 0 & 0 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\vspace{0.3em}
+All microsimulated policies are regressive. Medians used (not means) because 5 low-income vehicles report $>$100k miles.
+\end{frame}
+
+% ============================================================
+\begin{frame}{Burden Estimation: Rural Channel}
+\textbf{Source:} NHTS median cost for urban vs. rural HH, pooled across income
+
+\vspace{0.5em}
+\footnotesize
+\begin{tabular}{l cc | cc}
+\toprule
+ & \multicolumn{2}{c|}{Raw (\$/yr)} & \multicolumn{2}{c}{Normalized} \\
+Policy & Urban & Rural & Urban & Rural \\
+\midrule
+Mileage fee & 91 & 110 & $-$1 & $+$1 \\
+Fuel / Carbon tax & 12 & 15 & $-$1 & $+$1 \\
+Emission-based reg. & 3 & 11 & $-$1 & $+$1 \\
+Express toll lanes & 25 & 0 & $+$1 & $-$1 \\
+Delivery surcharge & 9 & 5 & $+$1 & $-$1 \\
+Reg. fees, WDT, bonds, EV & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\vspace{0.5em}
+\begin{itemize}
+    \item 4 policies: rural costs more (more driving, older vehicles)
+    \item 2 policies: urban costs more (toll lanes, deliveries)
+    \item 7 policies: no geographic differential
+\end{itemize}
+\end{frame}
+
+% ============================================================
+\begin{frame}{Burden Estimation: EV Channel}
+\textbf{Source:} Policy parameters + survey EV status\\
+\textbf{Three groups:} Owner ($n=61$), Intender ($n=273$), No-EV ($n=690$)
+
+\vspace{0.5em}
+\footnotesize
+\begin{tabular}{l ccc | ccc}
+\toprule
+ & \multicolumn{3}{c|}{Raw (\$/yr)} & \multicolumn{3}{c}{Normalized} \\
+Policy & Owner & Intender & No-EV & Owner & Intender & No-EV \\
+\midrule
+EV Reg. Fees & 100 & 50 & 0 & $+$1.00 & 0.00 & $-$1.00 \\
+EV Elec. Tax & 69 & 35 & 0 & $+$1.00 & $+$0.01 & $-$1.00 \\
+Clean Car Credit & 0 & $-$3,000 & 0 & $+$1.00 & $-$1.00 & $+$1.00 \\
+Fuel Tax & 0 & 9 & 19 & $-$1.00 & $-$0.05 & $+$1.00 \\
+Emission Reg. & 0 & 23 & 45 & $-$1.00 & $+$0.02 & $+$1.00 \\
+\midrule
+Mileage fee, others & \multicolumn{3}{c|}{Same for all} & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\vspace{0.3em}
+EV elec. tax: 12,000 mi/yr $\div$ 3.5 mi/kWh $\times$ \$0.02 = \$69/yr.\\
+Intender costs: midpoint between owner and no-EV (eventual adoption).\\
+\textbf{Key limitation:} NHTS has only 3 EVs $\to$ EV costs are assumed, not microsimulated.
+\end{frame}
+
+% ============================================================
+\begin{frame}{Revenue Projections: Assumptions}
+\footnotesize
+\begin{tabular}{ll}
+\toprule
+Parameter & Value \\
+\midrule
+Discount rate & 5\% real \\
+Horizon & 10 years (2025--2035) \\
+Gas consumption 2025 & 680M gallons/yr \\
+EV fleet 2025 & 15,000 \\
+EV growth & 30\%/yr (logistic, cap 250k) \\
+EV fleet 2035 & $\sim$127,000 \\
+Fuel efficiency gain & 1\%/yr \\
+VMT growth & 0.5\%/yr \\
+Vehicle registration growth & 0.5\%/yr \\
+Bond rate / term & 5\% / 20 years \\
+WDT base revenue & \$108.3M (NM FY2025) \\
+Toll AADT & 364,000 (I-25 + I-40 ABQ) \\
+Toll capture rate & 5\% \\
+Delivery growth & 3\%/yr \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\vspace{0.3em}
+\textbf{Discussion:} Are these parameters reasonable for NM?
+\end{frame}
+
+% ============================================================
+\begin{frame}{Revenue Projections: Results}
+\footnotesize
+\begin{tabular}{l rrr rl}
+\toprule
+Policy & Yr 1 (\$M) & Yr 5 (\$M) & Yr 10 (\$M) & NPV (\$M) & Trend \\
+\midrule
+Mileage-Based User Fee & 402.0 & 412.2 & 422.6 & 3,586 & Stable \\
+Increased Reg. Fees & 44.6 & 45.7 & 46.9 & 398 & Stable \\
+Fuel Tax Increase & 34.0 & 31.5 & 28.2 & 276 & Declining \\
+Carbon Offset Fuel Tax & 34.0 & 31.5 & 28.2 & 276 & Declining \\
+Infrastructure Bonds & 24.1 & 24.1 & 24.1 & 210 & Stable* \\
+Weight-Distance Tax & 21.7 & 22.8 & 23.9 & 198 & Growing \\
+Green Bonds & 20.1 & 20.1 & 20.1 & 175 & Stable* \\
+Delivery Surcharge & 14.8 & 17.2 & 19.9 & 149 & Growing \\
+Express Toll Lanes & 13.3 & 14.0 & 14.7 & 121 & Growing \\
+EV Registration Fees & 1.5 & 4.9 & 12.7 & 46 & Growing \\
+EV Electricity Tax & 1.1 & 3.5 & 8.9 & 32 & Growing \\
+Emission-Based Reg. & 0 & 0 & 0 & 0 & Revenue-neutral \\
+Clean Car Tax Credit & $-$17.3 & $-$49.8 & $-$92.1 & $-$422 & Cost grows \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\vspace{0.2em}
+\footnotesize *Bond debt service from existing fees (no new recurring revenue)
+\end{frame}
+
+% ============================================================
+\begin{frame}{Estimation: Regression Specification}
+
+\begin{equation*}
+\text{BWS}_{ij} = \alpha + \beta_1 \text{IncomeBurden}_{ij} + \beta_2 \text{RuralBurden}_{ij} + \beta_3 \text{EVBurden}_{ij} + \delta_j + \gamma \mathbf{X}_i + \varepsilon_{ij}
+\end{equation*}
+
+\vspace{0.3em}
+\begin{itemize}
+    \item Panel: 1,024 respondents $\times$ 13 policies = 13,312 obs
+    \item $\delta_j$: policy FE (absorb average popularity)
+    \item $\mathbf{X}_i$: 17 demographic controls
+    \item SE clustered at respondent level
+    \item Self-interest hypothesis: $\beta_k < 0$
+\end{itemize}
+
+\vspace{0.5em}
+\textbf{Key design feature:} Burden varies at respondent $\times$ policy level.\\
+Policy FE absorb between-policy differences.\\
+Coefficients capture within-policy variation: do people who pay more oppose more?
+\end{frame}
+
+% ============================================================
+\begin{frame}{Results: Main Specification (Progressive Controls)}
+\centering
+\footnotesize
+\input{../Paper/tables/tab_main_result}
+
+\vspace{0.5em}
+\normalsize
+SE clustered at respondent level. * $p<0.10$, ** $p<0.05$, *** $p<0.01$.
+\end{frame}
+
+% ============================================================
+\begin{frame}{Results: Policy Heterogeneity}
+\centering
+\footnotesize
+\input{../Paper/tables/tab_policy_heterogeneity}
+
+\vspace{0.5em}
+\normalsize
+``---'' = zero variance in that channel within subsample.\\
+EV channel significant across \textit{all} categories where it has variation.
+\end{frame}
+
+% ============================================================
+\begin{frame}{Results: EV Owner vs. Intender}
+\centering
+\footnotesize
+\input{../Paper/tables/tab_ev_split}
+
+\vspace{0.5em}
+\normalsize
+No-EV respondents drive the EV channel most strongly.\\
+Owners respond but weaker (fairness motivation?).\\
+Intenders show no self-interest alignment. Caveat: owner $n=61$.
+\end{frame}
+
+% ============================================================
+\begin{frame}{Results: Robustness}
+
+\footnotesize
+\begin{tabular}{lccc}
+\toprule
+ & Respondent & Two-way & Likert \\
+ & clustered & clustered ($df=12$) & outcome \\
+\midrule
+Income Burden & $-0.134$*** & $-0.134$ & $-0.082$** \\
+ & (0.051) & (0.114) & (0.033) \\[0.3em]
+Rural Burden & $-0.090$*** & $-0.090$*** & $-0.040$** \\
+ & (0.031) & (0.026) & (0.018) \\[0.3em]
+EV Burden & $-0.449$*** & $-0.449$*** & $-0.371$*** \\
+ & (0.045) & (0.132) & (0.031) \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\vspace{0.5em}
+\begin{itemize}
+    \item EV and rural survive two-way clustering
+    \item Income does not (sensitive to 13 policy clusters)
+    \item All three significant in Likert specification
+    \item Raw burden (natural units) also confirms: all three channels negative
+\end{itemize}
+\end{frame}
+
+% ============================================================
+\begin{frame}{Revenue-Acceptance Frontier}
+\centering
+\includegraphics[width=0.75\textwidth]{../Paper/Figures/fig_revenue_acceptance.pdf}
+\end{frame}
+
+% ============================================================
+\begin{frame}{Portfolio Analysis}
+
+\footnotesize
+\begin{tabular}{rclcr}
+\toprule
+Target & $N$ & Policies added (by popularity) & Portfolio NPV & Least popular \\
+\midrule
+\$25M/yr & 2 & WDT, EV Elec. Tax & \$230M & BWS $+0.84$ \\
+\$50M/yr & 5 & + EV Reg., Toll, Carbon Tax & \$673M & BWS $-0.54$ \\
+\$100M/yr & 7 & + Del. Surch., Fuel Tax & \$1,098M & BWS $-1.14$ \\
+\$200M/yr & 8 & + Mileage Fee & \$4,684M & BWS $-1.17$ \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\vspace{0.5em}
+\begin{itemize}
+    \item Structural gap (\$25M/yr): closeable with majority-supported policies
+    \item Project backlog (\$5.6B): requires unpopular policies
+    \item \textbf{Discussion:} Are these revenue targets right for NM?
+\end{itemize}
+\end{frame}
+
+% ============================================================
+\begin{frame}{Discussion Points}
+
+\begin{enumerate}
+    \item \textbf{Revenue assumptions:} Are the NM-specific parameters reasonable?
+    \begin{itemize}
+        \item WDT base (\$108.3M), toll AADT (364k), EV growth rate (30\%/yr)
+    \end{itemize}
+    \vspace{0.3em}
+    \item \textbf{EV burden construction:} We assumed \$100 EV reg fee, \$69 elec. tax. Should these be different?
+    \vspace{0.3em}
+    \item \textbf{Paper scope:} Should revenue projections be a core contribution or a policy extension?
+    \vspace{0.3em}
+    \item \textbf{Framing:} Self-interest predicts support, EV dominates. What's the most interesting angle for TRA?
+    \vspace{0.3em}
+    \item \textbf{Missing policies:} Should we have included others (e.g., sales tax, property tax, congestion pricing)?
+    \vspace{0.3em}
+    \item \textbf{Next steps:} Additional survey waves? Experimental design?
+\end{enumerate}
+\end{frame}
+
+% ============================================================
+\begin{frame}{}
+\centering
+\vspace{3em}
+{\Large Thank You}
+
+\vspace{2em}
+Yuting Yang\\
+yutingyang@unm.edu
+\end{frame}
+
+\end{document}

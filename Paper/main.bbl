@@ -1,0 +1,204 @@
+\ifx\undefined\bysame
+\newcommand{\bysame}{\leavevmode\hbox to\leftmargin{\hrulefill\,\,}}
+\fi
+\begin{thebibliography}{xx}
+
+\harvarditem[Agrawal and Nixon]{Agrawal and Nixon}{2024}{AgrawalNixon2024}
+{\bf Agrawal, Asha~Weinstein and Hilary Nixon}, ``Getting Mileage Fees Right:
+  What Does the {U.S.} Public Think?,'' {\it Public Finance and Management},
+  2024.
+
+\harvarditem[Allcott et al.]{Allcott, Lockwood and
+  Taubinsky}{2019}{AllcottLockwoodTaubinsky2019}
+{\bf Allcott, Hunt, Benjamin~B. Lockwood, and Dmitry Taubinsky}, ``Regressive
+  Sin Taxes, with an Application to the Optimal Soda Tax,'' {\it Quarterly
+  Journal of Economics}, 2019, {\it 134} (3), 1557--1626.
+
+\harvarditem[Cameron et al.]{Cameron, Gelbach and
+  Miller}{2011}{CameronGelbachMiller2011}
+{\bf Cameron, A.~Colin, Jonathon~B. Gelbach, and Douglas~L. Miller}, ``Robust
+  Inference With Multiway Clustering,'' {\it Journal of Business \& Economic
+  Statistics}, 2011, {\it 29} (2), 238--249.
+
+\harvarditem[Carattini et al.]{Carattini, Baranzini and
+  Thalmann}{2018}{CarattiniBaranziniThalmann2018}
+{\bf Carattini, Stefano, Andrea Baranzini, and Philippe Thalmann}, ``Overcoming
+  Public Resistance to Carbon Taxes,'' {\it WIREs Climate Change}, 2018, {\it
+  9} (5), e531.
+
+\harvarditem[Chen et al.]{Chen, Shen and Boardman}{2025}{ChenShenBoardman2025}
+{\bf Chen, Peng, Qing Shen, and Scott Boardman}, ``Road User Fees in the {USA}:
+  Theory, Research, and Practice,'' {\it Journal of Planning Literature}, 2025.
+
+\harvarditem[Davis and Knittel]{Davis and Knittel}{2019}{DavisKnittel2019}
+{\bf Davis, Lucas~W. and Christopher~R. Knittel}, ``Are Fuel Economy Standards
+  Regressive?,'' {\it Journal of the Association of Environmental and Resource
+  Economists}, 2019, {\it 6} (S1), S37--S67.
+
+\harvarditem[Douenne and Fabre]{Douenne and Fabre}{2022}{DouenneFabre2022}
+{\bf Douenne, Thomas and Adrien Fabre}, ``Yellow Vests, Pessimistic Beliefs,
+  and Carbon Tax Aversion,'' {\it American Economic Journal: Economic Policy},
+  2022, {\it 14} (1), 81--110.
+
+\harvarditem[Drews and van~den Bergh]{Drews and van~den
+  Bergh}{2016}{DrewsvandenBergh2016}
+{\bf Drews, Stefan and Jeroen C. J.~M. van~den Bergh}, ``What Explains Public
+  Support for Climate Policies? A Review of Empirical and Experimental
+  Studies,'' {\it Climate Policy}, 2016, {\it 16} (7), 855--876.
+
+\harvarditem[Eliasson and Mattsson]{Eliasson and
+  Mattsson}{2006}{EliassonMattsson2006}
+{\bf Eliasson, Jonas and Lars-G{\"o}ran Mattsson}, ``Equity Effects of
+  Congestion Pricing: Quantitative Methodology and a Case Study for
+  {Stockholm},'' {\it Transportation Research Part A: Policy and Practice},
+  2006, {\it 40} (7), 602--620.
+
+\harvarditem[{Federal Highway Administration}]{{Federal Highway
+  Administration}}{2023a}{NHTS2022}
+{\bf {Federal Highway Administration}}, ``2022 National Household Travel
+  Survey, Version 2.1,'' Technical Report, U.S. Department of Transportation
+  2023.
+
+\harvarditem[{Federal Highway Administration}]{{Federal Highway
+  Administration}}{2023b}{FHWA2023}
+{\bf \bysame{}}, ``Status of the Highway Trust Fund, Fiscal Year 2023,''
+  Technical Report, U.S. Department of Transportation 2023.
+
+\harvarditem[Glaeser et al.]{Glaeser, Gorback and
+  Poterba}{2023}{GlaeserGorbackPoterba2023}
+{\bf Glaeser, Edward~L., Caitlin~S. Gorback, and James~M. Poterba}, ``How
+  Regressive Are Mobility-Related User Fees and Gasoline Taxes?,'' {\it Tax
+  Policy and the Economy}, 2023, {\it 37}, 1--48.
+
+\harvarditem[Hsu et al.]{Hsu, Walters and Purgas}{2008}{HsuWaltersPurgas2008}
+{\bf Hsu, Shi-Ling, Joshua Walters, and Anthony Purgas}, ``Pollution Tax
+  Heuristics: An Empirical Study of Willingness to Pay Higher Gasoline Taxes,''
+  {\it Energy Policy}, 2008, {\it 36} (9), 3612--3619.
+
+\harvarditem[Ju et al.]{Ju, Rahman, Khan and
+  Burris}{2024}{JuRahmanKhanBurris2024}
+{\bf Ju, HyeMin, Musfira Rahman, Mahim Khan, and Mark Burris}, ``Distributional
+  Impact of a Vehicle Miles Traveled Fee,'' {\it Transportation Research
+  Record}, 2024, {\it 2678} (4), 478--491.
+
+\harvarditem[Kallbekken and S{\ae}len]{Kallbekken and
+  S{\ae}len}{2011}{KallbekkenSaelen2011}
+{\bf Kallbekken, Steffen and H{\aa}kon S{\ae}len}, ``Public Acceptance for
+  Environmental Taxes: Self-Interest, Environmental and Distributional
+  Concerns,'' {\it Energy Policy}, 2011, {\it 39} (5), 2966--2973.
+
+\harvarditem[Levinson]{Levinson}{2019}{Levinson2019}
+{\bf Levinson, Arik}, ``Energy Efficiency Standards Are More Regressive Than
+  Energy Taxes: Theory and Evidence,'' {\it Journal of the Association of
+  Environmental and Resource Economists}, 2019, {\it 6} (S1), S7--S36.
+
+\harvarditem[Louviere et al.]{Louviere, Flynn and
+  Marley}{2015}{LouviereFlynMarley2015}
+{\bf Louviere, Jordan~J., Terry~N. Flynn, and A.~A.~J. Marley}, {\it Best-Worst
+  Scaling: Theory, Methods and Applications}, Cambridge University Press, 2015.
+
+\harvarditem[McMullen et al.]{McMullen, Zhang and
+  Nakahara}{2010}{McMullenZhangNakahara2010}
+{\bf McMullen, B.~Starr, Lei Zhang, and Kyle Nakahara}, ``Distributional
+  Impacts of Changing from a Gasoline Tax to a Vehicle-Mile Tax for Light
+  Vehicles: A Case Study of {Oregon},'' {\it Transport Policy}, 2010, {\it 17}
+  (6), 359--366.
+
+\harvarditem[Metcalf]{Metcalf}{2023}{Metcalf2023}
+{\bf Metcalf, Gilbert~E.}, ``The Distributional Impacts of a {VMT}-Gas Tax
+  Swap,'' {\it Environmental and Energy Policy and the Economy}, 2023, {\it 4},
+  137--165.
+
+\harvarditem[{National Conference of State Legislatures}]{{National Conference
+  of State Legislatures}}{2024}{NCSL2024}
+{\bf {National Conference of State Legislatures}}, ``Special Fees on Plug-In
+  Hybrid and Electric Vehicles,'' Technical Report, NCSL 2024.
+
+\harvarditem[Nelson and Rowangould]{Nelson and
+  Rowangould}{2024}{NelsonRowangould2024}
+{\bf Nelson, Clare and Gregory Rowangould}, ``Data-Driven Analysis of Rural
+  Equity and Cost Concerns for Mileage-Based User Fees in {Vermont},'' {\it
+  Transportation Research Record}, 2024, {\it 2678} (4), 462--477.
+
+\harvarditem[{New Mexico Department of Transportation}]{{New Mexico Department
+  of Transportation}}{2024}{NMDOT2024}
+{\bf {New Mexico Department of Transportation}}, ``Statewide Transportation
+  Improvement Program, Fiscal Years 2025--2028,'' Technical Report, NMDOT 2024.
+
+\harvarditem[{New Mexico Legislative Finance Committee}]{{New Mexico
+  Legislative Finance Committee}}{2024}{NMLFC2024}
+{\bf {New Mexico Legislative Finance Committee}}, ``Post-Session Fiscal Review,
+  2024,'' Technical Report, New Mexico Legislature 2024.
+
+\harvarditem[Parry and Small]{Parry and Small}{2005}{ParrySmall2005}
+{\bf Parry, Ian W.~H. and Kenneth~A. Small}, ``Does {Britain} or the {United
+  States} Have the Right Gasoline Tax?,'' {\it American Economic Review}, 2005,
+  {\it 95} (4), 1276--1289.
+
+\harvarditem[Poterba]{Poterba}{1991}{Poterba1991}
+{\bf Poterba, James~M.}, ``Is the Gasoline Tax Regressive?,'' {\it Tax Policy
+  and the Economy}, 1991, {\it 5}, 145--164.
+
+\harvarditem[Rahman et al.]{Rahman, Ju and Burris}{2025}{RahmanJuBurris2025}
+{\bf Rahman, Musfira, HyeMin Ju, and Mark Burris}, ``Income and Geographic
+  Distribution of a Vehicle Miles Traveled Fee: Case Study of Four States,''
+  {\it Transportation Research Record}, 2025.
+
+\harvarditem[Santos and Rojey]{Santos and Rojey}{2004}{SantosRojey2004}
+{\bf Santos, Georgina and Laurent Rojey}, ``Distributional Impacts of Road
+  Pricing: The Truth Behind the Myth,'' {\it Transportation}, 2004, {\it 31}
+  (1), 21--42.
+
+\harvarditem[Schuitema et al.]{Schuitema, Steg and
+  Forward}{2010}{SchuitemaStegForward2010}
+{\bf Schuitema, Geertje, Linda Steg, and Sonja Forward}, ``Explaining
+  Differences in Acceptability Before and Acceptance After the Implementation
+  of a Congestion Charge in {Stockholm},'' {\it Transportation Research Part A:
+  Policy and Practice}, 2010, {\it 44} (2), 99--109.
+
+\harvarditem[Schweitzer and Taylor]{Schweitzer and
+  Taylor}{2008}{SchweitzerTaylor2008}
+{\bf Schweitzer, Lisa and Brian~D. Taylor}, ``Just Pricing: The Distributional
+  Effects of Congestion Pricing and Sales Taxes,'' {\it Transportation}, 2008,
+  {\it 35} (6), 797--812.
+
+\harvarditem[Sears and Funk]{Sears and Funk}{1991}{SearsFunk1991}
+{\bf Sears, David~O. and Carolyn~L. Funk}, ``The Role of Self-Interest in
+  Social and Political Attitudes,'' in ``Advances in Experimental Social
+  Psychology,'' Vol.~24, Academic Press, 1991, pp.~1--91.
+
+\harvarditem[Slothuus and Bisgaard]{Slothuus and
+  Bisgaard}{2021}{SlothuusBisgaard2021}
+{\bf Slothuus, Rune and Martin Bisgaard}, ``Party over Pocketbook? How Party
+  Cues Influence Opinion When Citizens Have a Stake in Policy,'' {\it American
+  Political Science Review}, 2021, {\it 115} (3), 1090--1096.
+
+\harvarditem[Sterner, ed]{Sterner, ed}{2012}{Sterner2012}
+{\bf Sterner, Thomas, ed.}, {\it Fuel Taxes and the Poor: The Distributional
+  Effects of Gasoline Taxation and Their Implications for Climate Policy}, RFF
+  Press/Routledge, 2012.
+
+\harvarditem[Tasnia et al.]{Tasnia, Pandey, Hridoy and
+  Hasnine}{2025}{TasniaPandeyHridoyHasnine2025}
+{\bf Tasnia, Rifa, Venktesh Pandey, Daud~Nabi Hridoy, and Md.~Sami Hasnine},
+  ``Review of Mileage-Based User Fees for Sustainable Transportation Funding:
+  Challenges, Opportunities, and Research Gaps,'' {\it Transportation Research
+  Record}, 2025.
+
+\harvarditem[Taylor and Kalauskas]{Taylor and
+  Kalauskas}{2010}{TaylorKalauskas2010}
+{\bf Taylor, Brian~D. and Rebecca Kalauskas}, ``Addressing Equity in Political
+  Debates Over Road Pricing,'' {\it Transportation Research Record}, 2010, {\it
+  2187}, 44--52.
+
+\harvarditem[Thalmann]{Thalmann}{2004}{Thalmann2004}
+{\bf Thalmann, Philippe}, ``The Public Acceptance of Green Taxes: 2 Million
+  Voters Express Their Opinion,'' {\it Public Choice}, 2004, {\it 119} (1--2),
+  179--217.
+
+\harvarditem[{U.S. Energy Information Administration}]{{U.S. Energy Information
+  Administration}}{2024}{EIA2024}
+{\bf {U.S. Energy Information Administration}}, ``Annual Energy Outlook 2024,''
+  Technical Report, EIA 2024.
+
+\end{thebibliography}

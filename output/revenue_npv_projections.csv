@@ -1,0 +1,14 @@
+policy_id,name,year_1,year_5,year_10,npv_10yr,assumption,trajectory
+13,Mileage-Based User Fee,402.0,412.151003757506,422.5583330803974,3586.4170693887163,1.5¢/mi × total VMT (grows with population),stable
+7,Increased Reg. Fees,44.575,45.70057460818614,46.854571385718195,397.67298723383584,"+$25/vehicle × growing vehicle base. Stable, EV-proof.",stable
+4,Carbon Offset Fuel Tax,34.0,31.522321025363958,28.155620138382176,275.76929410731145,+5¢/gal × declining gasoline consumption. Revenue does NOT fund roads.,declining
+6,Fuel Tax Increase,34.0,31.522321025363958,28.155620138382176,275.76929410731145,+5¢/gal × declining gasoline consumption. Funds roads.,declining
+5,Infrastructure Bonds,24.072776157207386,24.072776157207386,24.072776157207386,209.95637265276292,$300M issuance at 5% over 20yr → $24.1M/yr debt service from existing fees,stable
+8,Weight-Distance Tax,21.66,22.764877685166006,23.92611523640669,197.68887895331747,"+20% on $108.3M base, 1%/yr freight growth",growing
+2,Green Bonds,20.06064679767282,20.06064679767282,20.06064679767282,174.9636438773025,$250M issuance at 5% over 20yr → $20.1M/yr debt service,stable
+11,Delivery Surcharge,14.840000000000002,17.203627262612002,19.943719069466777,148.5487567255796,$0.28/delivery × 25 deliveries/capita × 3%/yr growth,growing
+10,Express Toll Lanes,13.286,13.963719525628601,14.676009558213265,121.26013138383081,"364,000 AADT × 5% capture × $2.00/trip, I-25 + I-40 ABQ",growing
+12,EV Registration Fees,1.5,4.934481635605833,12.662016305768342,46.16449684975072,$100/yr average × growing EV fleet,growing
+9,EV Electricity Tax,1.05,3.4541371449240827,8.863411414037838,32.315147794825506,"2¢/kWh × 3,500 kWh/yr × growing EV fleet",growing
+1,Emission-Based Reg. Fees,0.0,0.0,0.0,0.0,"Revenue-neutral: redistributes existing fees, no net new revenue",stable
+3,Clean Car Tax Credit,-17.307692307692314,-49.77531418486269,-92.05827479823762,-422.3840956004506,"$5,000 credit × new EV sales/yr. Revenue COST that grows with adoption.",declining

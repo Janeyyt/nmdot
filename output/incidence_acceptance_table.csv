@@ -1,0 +1,14 @@
+Policy,Category,Inc: Low-Income,Inc: Rural,Inc: EV Owner,BWS Score,Likert Mean,Support %
+Infra. Bonds,traditional,0.0,0.5,0.0,1.19,3.64,56.9
+Green Bonds,green,0.0,-0.5,0.0,0.93,3.55,54.5
+Weight-Dist.,traditional,-0.25,-0.25,0.0,0.93,3.58,59.0
+EV Elec. Tax,ev_specific,0.5,0.0,-1.0,0.85,3.55,57.1
+Clean Car Credit,ev_specific,-0.5,-0.25,1.0,0.7,3.34,48.5
+EV Reg. Fees,ev_specific,0.5,0.0,-1.0,0.66,3.5,54.9
+Emission Reg.,green,-0.5,-0.5,1.0,-0.1,2.94,35.4
+Toll Lanes,other,-0.25,0.25,0.0,-0.5,2.75,35.5
+Carbon Fuel Tax,green,-1.0,-1.0,1.0,-0.54,2.57,25.2
+Delivery Fee,other,-0.25,0.0,0.0,-0.57,2.63,26.6
+Fuel Tax,traditional,-1.0,-0.75,1.0,-1.14,2.28,20.5
+Mileage Fee,other,-0.5,-1.0,-0.5,-1.16,2.29,22.0
+Inc. Reg. Fees,traditional,-0.75,0.0,0.0,-1.24,2.22,19.2

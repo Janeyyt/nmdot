@@ -1,0 +1,64 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Self-Interest Predicts Policy Support}
+
+Table~\ref{tab:main_result} reports the three-channel specification with progressive addition of controls. The key coefficients are stable across all five columns, indicating that the results are not driven by omitted demographic variables.
+
+\begin{table}[H]
+\centering
+\caption{Self-interest test: three-channel specification}
+\label{tab:main_result}
+\small
+\input{tables/tab_main_result}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Dependent variable: BWS score ($-4$ to $+4$). Standard errors clustered at the respondent level in parentheses. All specifications include policy fixed effects. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.
+\end{minipage}
+\end{table}
+
+The EV burden channel dominates the results. In the full model (column 5), the coefficient is $-0.449$ ($p < 0.001$): respondents oppose policies that cost their EV ownership group more. A move from no-EV (score $= -1$) to EV owner (score $= +1$) within a policy that costs EV owners predicts a $0.449 \times 2 = 0.90$-point decrease in BWS score on the $[-4, +4]$ scale, approximately 11\% of the full range. This is a large and precisely estimated effect. EV owners and intenders oppose EV registration fees and EV electricity taxes, while no-EV respondents oppose fuel taxes and emission-based registration fees that cost them relative to EV owners. Both directions are consistent with self-interest.
+
+The rural burden channel is significant: $-0.090$ ($p = 0.004$). Rural respondents oppose policies that cost rural areas more, consistent with self-interest. A move from urban (score $= -1$) to rural (score $= +1$) predicts a $0.090 \times 2 = 0.18$-point decrease in BWS score.
+
+The income burden channel is also significant: $-0.134$ ($p = 0.009$). Low-income respondents oppose regressive policies more than high-income respondents do, consistent with the standard assumption in the distributional incidence literature \citep{Poterba1991, Metcalf2023}. A move from the least-burdened income group (score $= -1$) to the most-burdened (score $= +1$) predicts a $0.134 \times 2 = 0.27$-point decrease in BWS score.
+
+The Likert outcome confirms the pattern (Appendix Table~\ref{tab:likert}). All three channels are significant: EV ($-0.371$, $p < 0.001$), rural ($-0.040$, $p = 0.029$), and income ($-0.082$, $p = 0.012$).
+
+\subsection{Heterogeneity Across Policy Categories}
+
+Table~\ref{tab:policy_het} reports subsample regressions by policy category to test whether the burden coefficients differ across policy types.
+
+\begin{table}[H]
+\centering
+\caption{Policy heterogeneity: subsample regressions by policy category}
+\label{tab:policy_het}
+\small
+\input{tables/tab_policy_heterogeneity}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Each column estimates the three-channel specification on a subsample of policies within the indicated category. Cells marked ``---'' indicate zero variance in that burden channel within the subsample. Standard errors clustered at the respondent level in parentheses. All specifications include full controls and policy fixed effects. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.
+\end{minipage}
+\end{table}
+
+The EV burden channel is significant across all three categories where it has nonzero variance: traditional ($-0.611$, $p < 0.001$), green ($-0.510$, $p < 0.001$), and EV-specific ($-0.515$, $p < 0.001$). The consistency of the EV effect across policy categories indicates that respondents evaluate every policy partly through the lens of how it differentially affects EV and non-EV households. This is the paper's strongest finding.
+
+The income burden is significant for traditional policies ($-0.387$, $p < 0.001$), where the cost differences across income groups are largest (fuel taxes and registration fees are highly regressive). It is marginally significant for green policies ($-0.135$, $p = 0.090$). The rural channel is significant for ``other'' policies ($-0.089$, $p = 0.039$), which include express toll lanes (urban only), delivery surcharge (higher for urban), and mileage-based user fee (higher for rural).
+
+\subsection{EV Owner vs. Intender}
+
+To distinguish self-interest from group identity, we interact the EV burden with indicators for EV owner and intender status (Appendix Table~\ref{tab:ev_split}). The base EV coefficient (for no-EV respondents) is $-0.688$ ($p < 0.001$): respondents with no EV plans strongly oppose policies that cost non-EV users. The owner interaction is $+0.400$ ($p = 0.005$), yielding a net owner effect of $-0.288$: owners also act on self-interest but less strongly. The intender interaction is $+1.008$ ($p < 0.001$), yielding a net intender effect of $+0.320$: intenders do not oppose policies that would cost EV users upon adoption.
+
+The weaker owner response is consistent with a fairness motivation: EV owners may accept that they should contribute to road funding through EV-specific fees, partially offsetting the self-interest channel. The intender result suggests that prospective buyers have not yet internalized the future costs of EV ownership. These findings should be interpreted with caution given the small owner subsample ($n = 61$). Appendix Table~\ref{tab:full_controls} reports all demographic control coefficients.
+
+\subsection{Awareness and Party Interactions}
+
+Appendix Table~\ref{tab:interactions} reports interaction results. Awareness of New Mexico's current tax rates does not significantly moderate any of the three burden channels. Rural Democrats show stronger self-interest alignment ($-0.124$, $p = 0.044$ in the joint specification), suggesting that partisanship amplifies geographic self-interest for Democratic respondents. The absence of awareness moderation suggests that the self-interest alignment we observe operates through direct cost salience rather than through prior information about the tax system.
+
+\subsection{Robustness}
+
+Appendix Table~\ref{tab:twoway} reports two-way clustered standard errors following \citet{CameronGelbachMiller2011}. The EV channel remains highly significant under two-way clustering ($p = 0.005$ with conservative $df = 12$). The rural channel is also significant ($p = 0.005$). The income channel does not survive two-way clustering ($p = 0.26$), suggesting that the income result, while significant under respondent-level clustering, is sensitive to the small number of policy clusters.
+
+As an additional robustness check, we replace the three normalized burden channels with raw burden measured in natural units: income burden in percentage of income, rural burden in dollars per year, and EV burden in dollars per year (Appendix Table~\ref{tab:raw_robustness}). All three channels remain significant: income ($-1.40$, $p < 0.001$), rural ($-0.008$, $p = 0.091$), and EV ($-0.0001$, $p = 0.004$). This confirms the self-interest finding using directly interpretable cost measures rather than normalized scores.
+
+The progressive addition of controls in Table~\ref{tab:main_result} shows that the EV coefficient is remarkably stable from column 1 ($-0.453$) through column 5 ($-0.449$), indicating that the EV self-interest effect is not confounded by observable demographics.

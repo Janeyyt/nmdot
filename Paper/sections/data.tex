@@ -1,0 +1,40 @@
+\section{Survey Design and Data}
+\label{sec:data}
+
+\subsection{Survey Instrument}
+
+We administered an online survey via Qualtrics to current New Mexico residents aged 18 and older between January and April 2026. The survey collects socio-demographic information including income, ZIP code, political party, and EV ownership plans, followed by questions about awareness of the current funding system. The full instrument is provided in the appendix.
+
+The core of the survey evaluates 13 transportation funding policies using two complementary methods. First, a BWS design presents 13 choice sets in a balanced incomplete block design, each containing four policies with short descriptions. Respondents select the policy they most prefer and the one they least prefer in each set. Each policy appears in exactly four sets. A cheap talk script precedes the BWS section. Second, respondents rate each of the 13 policies on a 5-point Likert scale from ``Strongly Oppose'' to ``Strongly Support.'' Two attention checks (one per method) screen for inattentive responses.
+
+Table~\ref{tab:policies} lists the 13 policies with their survey descriptions, grouped into four categories: traditional (fuel tax increase, increased registration fees, infrastructure bonds, weight-distance tax), green (carbon offset fuel tax, emission-based registration fees, green bonds), EV-specific (clean car tax credit, EV electricity tax, EV registration fees), and other (delivery surcharge, express toll lanes, mileage-based user fee). These categories reflect the mechanism through which costs are distributed and are used in the policy heterogeneity analysis (Section~\ref{sec:results}).
+
+\begin{table}[H]
+\centering
+\caption{Surveyed transportation funding policies}
+\label{tab:policies}
+\footnotesize
+\input{tables/tab_policies}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Policy descriptions are adapted from the survey instrument. Categories are used in the policy heterogeneity analysis (Section~\ref{sec:results}).
+\end{minipage}
+\end{table}
+
+\subsection{Sample}
+
+The survey collected 1,024 complete responses from validated New Mexico residents. All passed two attention checks. The sample is 62.7\% female, 34.0\% Hispanic, and has a median age group of 35--54. By income, 38.8\% report household income below \$35,000, 34.6\% between \$35,000 and \$75,000, 20.1\% between \$75,000 and \$150,000, and 6.5\% above \$150,000. We classify respondents as rural or urban using the U.S. Department of Agriculture (USDA) Rural-Urban Continuum Codes applied to their ZIP code's county; 35.2\% of our sample is rural. EV ownership is 6.0\%, with an additional 16.5\% planning to purchase within five years. Figure~\ref{fig:demographics} in the appendix reports the full distribution of respondent characteristics.
+
+\subsection{BWS Score Construction}
+
+For each respondent $i$ and policy $j$, the BWS score is computed as:
+\begin{equation}
+\text{BWS}_{ij} = \sum_{s=1}^{13} \mathbf{1}[\text{policy } j \text{ chosen as best in set } s] - \sum_{s=1}^{13} \mathbf{1}[\text{policy } j \text{ chosen as worst in set } s]
+\end{equation}
+Since each policy appears in exactly four of the 13 choice sets, $\text{BWS}_{ij} \in [-4, +4]$. Positive scores indicate net preference; negative scores indicate net aversion. The scores are used as the primary outcome variable in the regression analysis.
+
+\subsection{External Data}
+
+We supplement the survey with two external data sources. First, the 2022 NHTS \citep[version 2.1;][]{NHTS2022} provides household-level data on VMT, vehicle age, fuel type, income, and urban/rural status. We use the Mountain Division (Census Division 8) filtered to MSA sizes comparable to New Mexico (non-MSA, MSA under 250,000, and MSA 500,000 to 1 million), excluding Denver, Phoenix, and Salt Lake City-sized metros. This yields 304 households and 605 vehicles, which we use for the distributional incidence microsimulation (Section~\ref{sec:incidence}).
+
+Second, we draw on New Mexico revenue data from the New Mexico Department of Transportation \citep{NMDOT2024}, the New Mexico Legislative Finance Committee \citep{NMLFC2024}, the Federal Highway Administration \citep{FHWA2023}, and the Energy Information Administration \citep{EIA2024} to construct 10-year revenue projections for each policy (Section~\ref{sec:descriptive}).

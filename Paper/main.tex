@@ -1,0 +1,306 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{natbib}
+\bibliographystyle{aer}
+
+% Title formatting
+\usepackage{titling}
+\pretitle{\begin{center}\large\bfseries}
+\posttitle{\end{center}}
+\preauthor{\begin{center}\normalsize}
+\postauthor{\end{center}}
+\predate{\begin{center}\normalsize}
+\postdate{\end{center}}
+
+\title{Who Should Pay for the Roads?\\How Distributional Burden Shapes Public Support\\for Transportation Funding Alternatives\thanks{This study was approved by the University of New Mexico Institutional Review Board (IRB \#2505200611).}}
+
+\author{
+Yuting Yang\thanks{Corresponding author. Department of Economics, University of New Mexico. Email: yutingyang@unm.edu.} \quad
+Jisub Seong\thanks{New Mexico Department of Transportation.} \quad
+Michael Morrison\thanks{New Mexico Department of Transportation.} \quad
+Kwaku Boakye\thanks{New Mexico Department of Transportation.} \quad
+Daye Kwon\thanks{New Mexico Economic Development Department.}
+}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\begin{abstract}
+\noindent \singlespacing
+Fuel tax revenues are declining as vehicles become more efficient and electric vehicle adoption grows. States must find alternative funding mechanisms, but it is unclear which alternatives the public will accept and whether public preferences reflect the distributional costs these policies impose. We survey 1,024 New Mexico residents who evaluate 13 transportation funding policies using Best-Worst Scaling and Likert ratings. For each policy, we microsimulate the distributional burden across income groups, urban/rural geography, and EV ownership status using household travel data from the 2022 National Household Travel Survey. We find that self-interest predicts policy support. Respondents oppose policies that cost their group more. The effect is strongest for EV ownership: EV owners and intenders oppose EV registration fees and electricity taxes, while non-EV respondents oppose fuel taxes that exempt EVs. Income and geographic burden also predict support but with smaller effects. The EV result holds across all policy categories and is robust to two-way clustering, suggesting that voters respond most to distributional costs they can easily identify. A revenue adequacy analysis reveals a persistent tradeoff: the policies with the broadest support generate the least revenue, while the highest-revenue policies are the least popular. As EV adoption accelerates, these findings suggest that transportation funding politics will increasingly divide along EV ownership lines.
+\end{abstract}
+
+\vspace{0.5em}
+\noindent\textbf{Keywords:} transportation policy, distributional incidence, public acceptance, Best-Worst Scaling, rural equity, mileage-based user fee
+
+\vspace{0.5em}
+\noindent\textbf{JEL Codes:} H23, H71, R48, D72
+
+\newpage
+\setcounter{page}{1}
+\onehalfspacing
+
+\input{sections/introduction}
+
+\input{sections/literature}
+
+\input{sections/data}
+
+\input{sections/incidence}
+
+% ================================================================
+\section{Descriptive Results}
+\label{sec:descriptive}
+
+\subsection{Policy Preference Rankings}
+
+Figures~\ref{fig:bws_rankings} and~\ref{fig:likert_distribution} present the policy preference rankings. Infrastructure bonds rank first (BWS $= +1.18$, 56.8\% support), followed by weight-distance tax ($+0.94$, 59.3\% support) and green bonds ($+0.92$, 54.5\% support). The bottom three are increased registration fees ($-1.24$, 19.3\% support), mileage-based user fee ($-1.17$, 22.0\%), and fuel tax increase ($-1.14$, 20.6\%). The BWS and Likert rankings are highly concordant. Appendix Table~\ref{tab:preferences} reports the full numerical scores.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{Figures/fig_bws_rankings.pdf}
+\caption{Policy preference rankings by Best-Worst Scaling score}
+\label{fig:bws_rankings}
+\begin{minipage}{0.9\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Mean BWS scores for 13 transportation funding policies. Each respondent evaluates 13 choice sets of 4 policies, selecting a most preferred and least preferred in each set. Scores range from $-4$ to $+4$. Colors indicate policy category: EV-specific (blue), Green (green), Traditional (red), Other (purple).
+\end{minipage}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{Figures/fig_likert_distribution.pdf}
+\caption{Distribution of Likert support ratings by policy}
+\label{fig:likert_distribution}
+\begin{minipage}{0.9\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Diverging stacked bar chart of 5-point Likert support ratings (1 = Strongly Oppose to 5 = Strongly Support). Bars are centered on the neutral category. Policies sorted by mean Likert score.
+\end{minipage}
+\end{figure}
+
+Respondents expressed strong openness to reform: 91\% said they would be open to exploring new funding methods. However, only 25\% knew the current gas and diesel tax rates, and the mean road condition rating was 5.4 out of 10.
+
+Preferences vary across demographic subgroups. Appendix Figure~\ref{fig:bws_by_subgroup} presents BWS scores separately by income group, geography, and EV status. Panel (a) shows that income groups largely agree on the ranking of policies, though low-income respondents are slightly more favorable toward the weight-distance tax and less favorable toward EV-specific policies. Panel (b) reveals that rural and urban respondents have similar preferences for most policies. Panel (c) shows the clearest divergence: EV owners strongly favor clean car tax credits and green bonds while rating fuel tax increases lower than non-owners. These descriptive patterns motivate the formal self-interest test in Section~\ref{sec:results}.
+
+\subsection{Revenue Projections}
+
+We project 10-year net present values (NPV) at a 5\% real discount rate for each policy. The projections account for three dynamic factors: declining gasoline consumption as the EV fleet grows from 15,000 to an estimated 127,000 by 2035 \citep{EIA2024}, fuel efficiency gains of 1\% per year, and 0.5\% annual growth in vehicle miles traveled and vehicle registrations. Bond revenues are annualized as debt service on a 20-year amortization at 5\%, consistent with the survey description (``repaid over 20 years using highway user fees''). Appendix Table~\ref{tab:revenue_detail} reports the full projections including Year 1, Year 5, Year 10, and 10-year NPV for each policy.
+
+The mileage-based user fee dominates on revenue (NPV \$3,586M) but is the second-least popular policy. Increased registration fees generate the second-highest recurring NPV (\$398M) but are the least popular. Fuel-based revenues decline 17\% over the projection period as gasoline consumption falls. EV-specific fees grow rapidly but from a small base (\$1--2M in Year 1), reaching \$9--13M by Year 10 as the EV fleet expands.
+
+\subsection{Combined Rankings and Policy Tradeoffs}
+
+Table~\ref{tab:combined} presents the combined rankings (see also Figure~\ref{fig:revenue_acceptance} in the appendix). The most popular policies generate the least revenue, and all high-revenue policies are regressive and unpopular. Infrastructure bonds, while the most popular, produce zero net \textit{recurring} revenue: the \$24.1 million per year in debt service consumes existing highway user fee revenue rather than generating new funding. This distinction between one-time bond proceeds and recurring revenue streams is critical for long-term fiscal planning.
+
+\begin{table}[H]
+\centering
+\caption{Combined policy rankings: acceptance, revenue, and distributional direction}
+\label{tab:combined}
+\small
+\input{tables/tab_combined}
+\end{table}
+
+\subsection{Funding Gap and Portfolio Analysis}
+
+The structural funding gap from inflation erosion and fuel revenue decline is approximately \$25 million per year \citep{NMDOT2024, NMLFC2024}. We construct policy portfolios by adding recurring-revenue policies in order of public acceptance (highest BWS first) until the cumulative 10-year NPV meets or exceeds the target (Appendix Table~\ref{tab:portfolio}).
+
+The \$25 million per year gap (10-year NPV target of \$218M) can be closed with just the weight-distance tax and EV electricity tax, both of which command majority support (BWS $> 0.8$). This ``popular portfolio'' is notable because both policies are regressive (the weight-distance tax passes through to consumer prices, and the EV electricity tax falls on EV owners who tend to be higher-income), yet they enjoy broad support, likely because the weight-distance tax targets commercial vehicles and the EV electricity tax is framed as a fairness correction for EV owners who do not pay fuel taxes.
+
+At \$50 million per year, the portfolio must expand to five policies including express toll lanes and carbon offset fuel tax, and public support for the least popular included policy drops below 30\%. At \$100 million per year, the portfolio requires the fuel tax increase (BWS $= -1.14$, 21\% support). At \$200 million per year, the mileage-based user fee becomes necessary (BWS $= -1.17$, 22\% support). The \$200 million target is the only scenario that would make meaningful progress on the \$5.6 billion project backlog \citep{NMDOT2024}, but it requires a policy portfolio that a large majority of respondents opposes.
+
+The portfolio analysis underscores a key practical finding: the gap between the structural funding need (\$25M/yr) and the project backlog (\$5.6B) is itself the policy problem. The structural gap is manageable with popular policies; the backlog is not.
+
+% ================================================================
+
+\input{sections/estimation}
+
+\input{sections/results}
+
+\input{sections/discussion}
+
+\section*{Data Availability}
+
+The survey data used in this study are available from the corresponding author upon reasonable request, subject to IRB restrictions (University of New Mexico IRB \#2505200611). The 2022 National Household Travel Survey is publicly available at \url{https://nhts.ornl.gov}.
+
+\section*{Declaration of Generative AI Use}
+
+The authors used Claude (Anthropic) to assist with data analysis scripting, LaTeX formatting, and manuscript editing during the preparation of this work. All analytical decisions, research design, interpretation of results, and scientific content were made by the authors. The authors reviewed and edited all AI-assisted output and take full responsibility for the content of the publication.
+
+\newpage
+\singlespacing
+\bibliography{references}
+
+\newpage
+\appendix
+\renewcommand{\thefigure}{A.\arabic{figure}}
+\renewcommand{\thetable}{A.\arabic{table}}
+\setcounter{figure}{0}
+\setcounter{table}{0}
+\onehalfspacing
+\section{Additional Tables and Figures}
+\label{sec:appendix}
+
+% Tables sorted by first reference in text
+
+\begin{table}[H]
+\centering
+\caption{Raw distributional burden: microsimulated cost as percentage of income}
+\label{tab:burden_raw}
+\footnotesize
+\input{tables/tab_burden_raw}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Each dimension is reported in its natural unit. Income columns: median annual cost as \% of income from 2022 NHTS Mountain Division data (304 households, 605 vehicles), using income midpoints \$22,500, \$55,000, \$112,500, \$200,000. Geography columns: median annual cost in dollars, pooled across income groups. EV columns: annual cost in dollars by EV ownership status. EV electricity tax computed as 12,000 mi/yr $\div$ 3.5 mi/kWh $\times$ \$0.02/kWh $=$ \$69/yr. Intender values are midpoints between owner and no-EV, reflecting partial future exposure upon adoption. Clean car tax credit: \$3,000 benefit for intenders only.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Policy preference rankings}
+\label{tab:preferences}
+\small
+\input{tables/tab_preferences}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Revenue projections: 10-year detail}
+\label{tab:revenue_detail}
+\footnotesize
+\input{tables/tab_revenue_detail}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Annual revenue projections at 5\% real discount rate. Gasoline consumption declines with EV displacement (EV fleet grows from 15,000 to 127,000) and 1\%/yr efficiency gains. Bonds are annualized as debt service on 20-year amortization. Clean car tax credit is a revenue cost (forgone tax receipts). Emission-based registration fees are revenue-neutral by design.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Portfolio analysis: policies needed to meet revenue targets}
+\label{tab:portfolio}
+\footnotesize
+\input{tables/tab_portfolio}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Policies are added in order of public acceptance (highest BWS score first) until cumulative 10-year NPV meets or exceeds the target. Only recurring-revenue policies are included (bonds, clean car credit, and emission-based registration fees excluded). ``Least Popular Policy BWS Score'' is the BWS score of the least popular policy required in the portfolio.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Robustness: BWS vs. Likert outcome}
+\label{tab:likert}
+\input{tables/tab_likert_robustness}
+\begin{minipage}{0.75\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Column (1) uses BWS score ($-4$ to $+4$) as the dependent variable. Column (2) uses 5-point Likert support rating ($1$ to $5$). Full controls and policy fixed effects included. Standard errors clustered at the respondent level. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{EV burden by ownership group: owner vs. intender vs. no-EV}
+\label{tab:ev_split}
+\input{tables/tab_ev_split}
+\begin{minipage}{0.8\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} The base EV burden coefficient captures the effect for no-EV respondents ($n = 690$). Interaction terms show the differential effect for EV owners ($n = 61$) and intenders ($n = 273$). Net effects are computed as the base plus the interaction. Standard errors clustered at the respondent level. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Full regression with demographic controls}
+\label{tab:full_controls}
+\footnotesize
+\input{tables/tab_full_controls}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Dependent variable: BWS score ($-4$ to $+4$). Standard errors clustered at the respondent level in parentheses. Base categories: male, non-Hispanic, Independent, age 55+, less than bachelor's, White, income $<$\$35k, urban, non-EV owner. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Awareness and party interaction results}
+\label{tab:interactions}
+\input{tables/tab_interactions}
+\begin{minipage}{0.85\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Column (1) interacts all three burden channels with an indicator for prior awareness of New Mexico's gas and diesel tax rates (25\% of respondents). Column (2) interacts the rural burden with party indicators (Democrat and Republican, with Independent as base). Column (3) includes both awareness and party interactions for the rural channel. Standard errors clustered at the respondent level. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Robustness: two-way clustered standard errors}
+\label{tab:twoway}
+\input{tables/tab_twoway_cluster}
+\begin{minipage}{0.75\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Column (1) clusters at the respondent level. Column (2) uses two-way clustering at the respondent and policy level following \citet{CameronGelbachMiller2011}, with conservative degrees of freedom equal to the number of policy clusters minus one ($df = 12$). Coefficients are identical; only standard errors differ.
+\end{minipage}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Robustness: raw burden in natural units}
+\label{tab:raw_robustness}
+\input{tables/tab_raw_robustness}
+\begin{minipage}{0.85\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Column (1) uses normalized $[-1,+1]$ burden scores. Column (2) uses raw burden in natural units: income burden as \% of income, rural burden in \$/yr, EV burden in \$/yr. Standard errors clustered at the respondent level. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.
+\end{minipage}
+\end{table}
+
+% Figures sorted by first reference in text
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_demographics.pdf}
+\caption{Sample demographics}
+\label{fig:demographics}
+\begin{minipage}{0.9\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Distribution of respondent characteristics across nine demographic dimensions. Percentages may not sum to 100 due to rounding.
+\end{minipage}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_bws_by_subgroup.pdf}
+\caption{Policy preferences by subgroup}
+\label{fig:bws_by_subgroup}
+\begin{minipage}{0.9\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Mean BWS scores by demographic subgroup. Panel (a): four income groups. Panel (b): urban vs. rural. Panel (c): EV owners, EV intenders, and no-EV respondents. Policies sorted by overall mean BWS score.
+\end{minipage}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Figures/fig_revenue_acceptance.pdf}
+\caption{Revenue-acceptance frontier}
+\label{fig:revenue_acceptance}
+\begin{minipage}{0.9\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Each point represents one of 13 policies. The horizontal axis shows the 10-year NPV of projected revenue (\$M, 5\% discount rate). The vertical axis shows mean BWS score (public acceptance). Revenue projections account for declining gasoline consumption and growing EV fleet. Bond revenues are annualized as debt service on 20-year amortization. Clean Car Tax Credit has negative revenue (forgone tax receipts). Colors indicate policy category.
+\end{minipage}
+\end{figure}
+
+\end{document}

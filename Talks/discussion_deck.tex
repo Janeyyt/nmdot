@@ -1,0 +1,370 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{float}
+
+\title{\textbf{Who Should Pay for the Roads?}\\[0.3em]
+\large Distributional Burden and Public Support for Transportation Funding Alternatives\\[0.5em]
+}
+\author{Yuting Yang, Jisub Seong, Michael Morrison, Kwaku Boakye, Daye Kwon}
+\date{\today}
+
+\begin{document}
+\maketitle
+\onehalfspacing
+
+% ============================================================
+\section{Overview}
+
+This paper does four things:
+\begin{enumerate}
+    \item \textbf{Survey:} 1,024 NM residents rate 13 transportation funding policies (BWS + Likert)
+    \item \textbf{Microsimulate policy burden:} Estimate who bears the cost of each policy (income, rural/urban, EV status)
+    \item \textbf{Test:} Does a respondent's estimated burden predict their policy support?
+    \item \textbf{Revenue:} 10-year NPV projections and portfolio analysis
+\end{enumerate}
+
+\textbf{Preliminary results:} Self-interest predicts support. EV ownership is the dominant channel. Respondents oppose policies that cost their EV group more. Income and rural channels are also significant but smaller.
+
+% ============================================================
+\section{13 proposed transportation policies}
+Grouped into 4 categories (the parentheses are the assumed policy magnitudes for the burden and revenue estimation):
+\begin{table}[H]
+\centering
+\footnotesize
+\begin{tabular}{ll}
+\toprule
+\textit{Traditional} & \textit{Green} \\
+\midrule
+Fuel Tax Increase (+5\textcent/gal) & Carbon Offset Fuel Tax (+5\textcent/gal, env. projects) \\
+Increased Registration Fees (+\$25/vehicle) & Emission-Based Registration Fees (by vehicle age) \\
+Infrastructure Bonds (\$300M, 20yr) & Green Bonds (\$250M, 20yr) \\
+Weight-Distance Tax (+20\% on trucks) & \\
+\midrule
+\textit{EV-specific} & \textit{Other} \\
+\midrule
+Clean Car Tax Credit (\$3,000) & Delivery Surcharge (\$0.28/delivery) \\
+EV Electricity Tax (2\textcent/kWh) & Express Toll Lanes (\$2/trip, I-25/I-40) \\
+EV Registration Fees (\$100/yr) & Mileage-Based User Fee (1.5\textcent/mi) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================
+\section{Survey Results}
+
+\subsection{Policy Rankings}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{../Paper/Figures/fig_bws_rankings.pdf}
+\caption{BWS scores for 13 policies ($N = 1{,}024$)}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{../Paper/Figures/fig_likert_distribution.pdf}
+\caption{Likert support distribution}
+\end{figure}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../Paper/Figures/fig_bws_by_subgroup.pdf}
+\caption{BWS scores by income group, geography, and EV status}
+\end{figure}
+
+% ============================================================
+\section{Burden Estimation}
+
+\subsection{Income Burden}
+
+\textbf{Data source:} 2022 NHTS Mountain Division (304 households, 605 vehicles)
+
+\noindent \textbf{Method:}
+\begin{itemize}
+    \item For each NHTS household, compute annual dollar cost of each policy given their number of vehicles, miles traveled per year, vehicle age, etc
+    \item Express as \% of income (midpoints: \$22.5k, \$55k, \$112.5k, \$200k)
+    \item Take medians within each income group (means distorted by outliers)
+    \item Normalize to $[-1, +1]$: most-burdened group = $+1$, least = $-1$
+\end{itemize}
+
+\textbf{Cost formulas:}
+\begin{itemize}
+    \item \textbf{Fuel tax / Carbon offset:} For each NHTS household, annual gallons = VMT / MPG. MPG estimated from vehicle age (age $\leq$ 3: 30 MPG; 4--7: 27; 8--12: 24; 13+: 20). Annual cost = gallons $\times$ \$0.05/gal. Median household cost: \$12--19/yr depending on income group.
+    \item \textbf{Mileage fee:} VMT $\times$ \$0.015/mi. Applies to all vehicles regardless of fuel type. Median cost ranges from \$45/yr ($<$\$35k) to \$108/yr (\$150k+) reflecting VMT differences.
+    \item \textbf{Registration fees:} Flat \$25/vehicle $\times$ number of vehicles per household. No income or geographic variation in per-vehicle cost, but low-income households own fewer vehicles.
+    \item \textbf{Emission-based reg. fees:} Continuous formula: (vehicle age $-$ 9 years) $\times$ \$5/yr. Fleet median age is 9 years. Older vehicles pay more. Low-income households have median vehicle age 18 years $\to$ surcharge of \$45/yr. High-income vehicles are near the median $\to$ \$0.
+    \item \textbf{Weight-distance tax:} Not directly paid by households. We assume a \$50/yr consumer pass-through from a 20\% increase on the current \$108.3M WDT base. This is a rough estimate. \textbf{NMDOT may have better data on freight cost pass-through rates.}
+    \item \textbf{Express toll lanes:} \$2/trip $\times$ 250 workdays $\times$ 5\% capture rate, divided by vehicles per household. Applies only to urban households (I-25, I-40 ABQ corridors). Rural = \$0. \textbf{NMDOT has actual AADT data that could refine the capture rate assumption.}
+    \item \textbf{Delivery surcharge:} \$0.28/delivery $\times$ 25 deliveries/yr per household = \$7/yr. Urban households receive more deliveries (est. \$9) than rural (\$5). National average assumed; \textbf{NM-specific delivery data would improve this.}
+    \item \textbf{Bonds:} \$0 direct household cost. Debt service (\$24.1M/yr for infrastructure bonds, \$20.1M/yr for green bonds) comes from existing highway user fees.
+\end{itemize}
+
+\textbf{What the NHTS provides vs. what we assume:}
+\begin{itemize}
+    \item \textbf{From NHTS:} VMT per vehicle, number of vehicles, vehicle age, household income, urban/rural status
+    \item \textbf{Assumed:} MPG from vehicle age (not observed in NHTS), toll capture rate, delivery frequency, WDT pass-through, EV-specific costs
+    \item \textbf{NHTS limitation:} 304 households from Mountain Division (8 states), not NM-specific. Only 3 EVs in sample.
+\end{itemize}
+
+\textbf{Potential improvements with NMDOT data:}
+\begin{itemize}
+    \item NM vehicle registration data: actual vehicle counts, ages, and fuel types by county/ZIP
+    \item NM VMT data by road class: refine urban/rural driving estimates
+    \item WDT revenue data: calibrate pass-through assumptions
+    \item Toll feasibility studies (if any): refine AADT and capture rate for I-25/I-40
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Income burden: raw and normalized}
+\footnotesize
+\begin{tabular}{l cccc | cccc}
+\toprule
+ & \multicolumn{4}{c|}{Raw (\% of income)} & \multicolumn{4}{c}{Normalized $[-1,+1]$} \\
+Policy & $<$\$35k & \$35--75k & \$75--150k & \$150k+ & $<$\$35k & \$35--75k & \$75--150k & \$150k+ \\
+\midrule
+Mileage fee & 0.556 & 0.273 & 0.160 & 0.120 & $+$1.00 & $-$0.30 & $-$0.82 & $-$1.00 \\
+Weight-dist. & 0.222 & 0.091 & 0.044 & 0.025 & $+$1.00 & $-$0.33 & $-$0.81 & $-$1.00 \\
+Emission reg. & 0.200 & 0.009 & 0.000 & 0.000 & $+$1.00 & $-$0.91 & $-$1.00 & $-$1.00 \\
+Inc. reg. fees & 0.111 & 0.091 & 0.044 & 0.025 & $+$1.00 & $+$0.53 & $-$0.56 & $-$1.00 \\
+Fuel tax & 0.083 & 0.042 & 0.021 & 0.016 & $+$1.00 & $-$0.22 & $-$0.85 & $-$1.00 \\
+Toll lanes & 0.111 & 0.045 & 0.022 & 0.013 & $+$1.00 & $-$0.35 & $-$0.82 & $-$1.00 \\
+Delivery & 0.031 & 0.013 & 0.006 & 0.004 & $+$1.00 & $-$0.33 & $-$0.85 & $-$1.00 \\
+Bonds, EV & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All microsimulated policies are regressive: $<$\$35k always bears highest \% of income.
+
+\subsection{Rural Burden}
+
+\textbf{Source:} NHTS median cost for urban vs. rural households, pooled across income
+
+\begin{table}[H]
+\centering
+\caption{Rural burden: raw and normalized}
+\footnotesize
+\begin{tabular}{l cc | cc}
+\toprule
+ & \multicolumn{2}{c|}{Raw (\$/yr)} & \multicolumn{2}{c}{Normalized} \\
+Policy & Urban & Rural & Urban & Rural \\
+\midrule
+Mileage fee & 91 & 110 & $-$1 & $+$1 \\
+Fuel / Carbon tax & 12 & 15 & $-$1 & $+$1 \\
+Emission reg. & 3 & 11 & $-$1 & $+$1 \\
+Express toll & 25 & 0 & $+$1 & $-$1 \\
+Delivery surch. & 9 & 5 & $+$1 & $-$1 \\
+Reg. fees, WDT, bonds, EV & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Rural costs more for 4 policies (more driving, older vehicles). Urban costs more for 2 (toll lanes, deliveries).
+
+\subsection{EV Burden}
+
+\textbf{Source:} Policy parameters + survey EV ownership status
+
+\textbf{Three groups:} Owner ($n=61$), Intender ($n=273$), No-EV ($n=690$)
+
+\textbf{Key limitation:} NHTS has only 3 EVs, so EV costs are assumed from policy parameters, not microsimulated.
+
+\begin{table}[H]
+\centering
+\caption{EV burden: raw and normalized}
+\footnotesize
+\begin{tabular}{l ccc | ccc}
+\toprule
+ & \multicolumn{3}{c|}{Raw (\$/yr)} & \multicolumn{3}{c}{Normalized $[-1,+1]$} \\
+Policy & Owner & Intender & No-EV & Owner & Intender & No-EV \\
+\midrule
+EV Reg. Fees & 100 & 50 & 0 & $+$1.00 & 0.00 & $-$1.00 \\
+EV Elec. Tax & 69 & 35 & 0 & $+$1.00 & $+$0.01 & $-$1.00 \\
+Clean Car Credit & 0 & $-$3,000 & 0 & $+$1.00 & $-$1.00 & $+$1.00 \\
+Fuel Tax & 0 & 9 & 19 & $-$1.00 & $-$0.05 & $+$1.00 \\
+Emission Reg. & 0 & 23 & 45 & $-$1.00 & $+$0.02 & $+$1.00 \\
+Mileage fee, others & \multicolumn{3}{c|}{Same for all} & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+EV electricity tax: 12,000 mi/yr $\div$ 3.5 mi/kWh $\times$ \$0.02/kWh = \$69/yr.\\
+Intender costs: midpoint between owner and no-EV (reflects eventual adoption).
+
+% ============================================================
+\section{Revenue Projections}
+
+\subsection{Assumptions}
+
+\begin{table}[H]
+\centering
+\caption{Revenue model parameters --- \textbf{for discussion}}
+\footnotesize
+\begin{tabular}{ll}
+\toprule
+Parameter & Value \\
+\midrule
+Discount rate & 5\% real \\
+Horizon & 10 years (2025--2035) \\
+Gas consumption 2025 & 680M gallons/yr \\
+EV fleet 2025 $\to$ 2035 & 15,000 $\to$ 127,000 (30\%/yr logistic, cap 250k) \\
+Fuel efficiency gain & 1\%/yr \\
+VMT / vehicle registration growth & 0.5\%/yr each \\
+Bond rate / term & 5\% / 20 years \\
+WDT base revenue & \$108.3M (NM FY2025) \\
+Toll AADT & 364,000 (I-25 + I-40 ABQ) \\
+Toll capture rate & 5\% \\
+Deliveries per capita & 25/yr, growing 3\%/yr \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Results}
+
+\begin{table}[H]
+\centering
+\caption{Revenue projections: 10-year detail}
+\footnotesize
+\begin{tabular}{l rrrrl}
+\toprule
+Policy & Yr 1 (\$M) & Yr 5 (\$M) & Yr 10 (\$M) & NPV (\$M) & Trend \\
+\midrule
+Mileage-Based User Fee & 402.0 & 412.2 & 422.6 & 3,586 & Stable \\
+Increased Reg. Fees & 44.6 & 45.7 & 46.9 & 398 & Stable \\
+Fuel Tax Increase & 34.0 & 31.5 & 28.2 & 276 & Declining \\
+Carbon Offset Fuel Tax & 34.0 & 31.5 & 28.2 & 276 & Declining \\
+Infrastructure Bonds* & 24.1 & 24.1 & 24.1 & 210 & Stable \\
+Weight-Distance Tax & 21.7 & 22.8 & 23.9 & 198 & Growing \\
+Green Bonds* & 20.1 & 20.1 & 20.1 & 175 & Stable \\
+Delivery Surcharge & 14.8 & 17.2 & 19.9 & 149 & Growing \\
+Express Toll Lanes & 13.3 & 14.0 & 14.7 & 121 & Growing \\
+EV Registration Fees & 1.5 & 4.9 & 12.7 & 46 & Growing \\
+EV Electricity Tax & 1.1 & 3.5 & 8.9 & 32 & Growing \\
+Emission-Based Reg. & 0 & 0 & 0 & 0 & Rev-neutral \\
+Clean Car Tax Credit & $-$17.3 & $-$49.8 & $-$92.1 & $-$422 & Cost grows \\
+\bottomrule
+\end{tabular}
+\end{table}
+\footnotesize *Bond debt service from existing fees (no new recurring revenue)
+\normalsize
+
+% ============================================================
+\section{Regression Results}
+
+\subsection{Specification}
+
+$$\text{BWS}_{ij} = \alpha + \beta_1 \text{IncomeBurden}_{ij} + \beta_2 \text{RuralBurden}_{ij} + \beta_3 \text{EVBurden}_{ij} + \delta_j + \gamma \mathbf{X}_i + \varepsilon_{ij}$$
+
+\begin{itemize}
+    \item Panel: 1,024 respondents $\times$ 13 policies = 13,312 observations
+    \item $\delta_j$: policy fixed effects (absorb average popularity of each policy)
+    \item $\mathbf{X}_i$: 17 demographic controls (gender, ethnicity, race, age, education, income group, party, rural, EV owner)
+    \item SE clustered at respondent level
+    \item Self-interest hypothesis: $\beta_k < 0$ (oppose policies that cost you more)
+\end{itemize}
+
+\subsection{Main Results}
+
+\begin{table}[H]
+\centering
+\caption{Main specification: progressive controls}
+\small
+\input{../Paper/tables/tab_main_result}
+\end{table}
+
+\textbf{Key takeaway:} All three channels negative (self-interest aligned). EV dominates. Stable across all control specifications.
+
+\subsection{Policy Heterogeneity}
+
+\begin{table}[H]
+\centering
+\caption{Subsample by policy category}
+\small
+\input{../Paper/tables/tab_policy_heterogeneity}
+\end{table}
+
+EV channel significant in all three categories where it has variation. Income significant only for traditional policies.
+
+\subsection{EV Owner vs. Intender}
+
+\begin{table}[H]
+\centering
+\caption{EV burden interactions by ownership group}
+\small
+\input{../Paper/tables/tab_ev_split}
+\end{table}
+
+No-EV respondents drive the EV channel most strongly ($-0.688$). Owners respond but weaker (net $-0.288$). Intenders show no self-interest alignment (net $+0.320$). Owner $n = 61$, interpret with caution.
+
+\subsection{Robustness}
+
+\begin{table}[H]
+\centering
+\caption{Robustness checks}
+\footnotesize
+\begin{tabular}{lccc}
+\toprule
+ & (1) Respondent & (2) Two-way & (3) Likert \\
+ & clustered & clustered ($df=12$) & outcome \\
+\midrule
+Income Burden & $-0.134$*** & $-0.134$ & $-0.082$** \\
+ & (0.051) & (0.114) & (0.033) \\[0.3em]
+Rural Burden & $-0.090$*** & $-0.090$*** & $-0.040$** \\
+ & (0.031) & (0.026) & (0.018) \\[0.3em]
+EV Burden & $-0.449$*** & $-0.449$*** & $-0.371$*** \\
+ & (0.045) & (0.132) & (0.031) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+EV and rural survive two-way clustering. Income does not. All three significant in Likert.
+
+% ============================================================
+\section{Revenue-Acceptance Tradeoff}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{../Paper/Figures/fig_revenue_acceptance.pdf}
+\caption{Revenue-acceptance frontier}
+\end{figure}
+
+\subsection{Portfolio Analysis}
+
+\begin{table}[H]
+\centering
+\caption{Policies needed to meet revenue targets}
+\footnotesize
+\begin{tabular}{rclr}
+\toprule
+Target & $N$ & Policies (added by popularity) & Least popular BWS \\
+\midrule
+\$25M/yr & 2 & WDT, EV Elec. Tax & $+0.84$ \\
+\$50M/yr & 5 & + EV Reg., Toll Lanes, Carbon Tax & $-0.54$ \\
+\$100M/yr & 7 & + Del. Surch., Fuel Tax & $-1.14$ \\
+\$200M/yr & 8 & + Mileage Fee & $-1.17$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Structural gap (\$25M/yr) closeable with popular policies. Project backlog (\$5.6B) requires unpopular policies.
+
+% ============================================================
+\section{Discussion points}
+
+\begin{enumerate}
+    \item \textbf{Revenue assumptions:} Are the NM parameters reasonable? (WDT base \$108.3M, toll AADT 364k, EV growth 30\%/yr, gas consumption 680M gal)
+    \item \textbf{Burden estimation:} Does the NMDOT has detailed data that allows for a more empirically sound burden estimtation? 
+    \item \textbf{EV cost assumptions:} We assumed \$100 EV reg fee, \$69 electricity tax, \$3,000 clean car credit. Should these be different?
+    \item \textbf{Paper scope:} Should revenue projections be a core contribution or a policy extension?
+    \item \textbf{Framing:} Self-interest predicts support, EV dominates. Where should we target?
+\end{enumerate}
+
+\end{document}

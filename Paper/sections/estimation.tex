@@ -1,0 +1,23 @@
+\section{Estimation Strategy}
+\label{sec:estimation}
+
+\subsection{Self-Interest Test}
+
+We construct a respondent-by-policy panel with 13,312 observations (1,024 respondents $\times$ 13 policies). The primary specification estimates whether respondents support or oppose policies that cost them more along each of the three distributional dimensions:
+\begin{equation}
+\text{BWS}_{ij} = \alpha + \beta_1 \, \text{IncomeBurden}_{ij} + \beta_2 \, \text{RuralBurden}_{ij} + \beta_3 \, \text{EVBurden}_{ij} + \delta_j + \gamma \mathbf{X}_i + \varepsilon_{ij}
+\label{eq:main}
+\end{equation}
+where $\text{BWS}_{ij}$ is respondent $i$'s BWS score for policy $j$ (ranging from $-4$ to $+4$). All three burden variables use a consistent relative framing on $[-1, +1]$, where $+1$ indicates the most-burdened group and $-1$ the least-burdened (Table~\ref{tab:burden_normalized}). $\text{IncomeBurden}_{ij}$ is the microsimulated income burden normalized within each policy across four income groups. $\text{RuralBurden}_{ij}$ takes the value $+1$ for the geographic group (urban or rural) that bears higher cost and $-1$ for the other. $\text{EVBurden}_{ij}$ assigns scores to three groups (EV owners, EV intenders, and no-EV respondents) based on how each policy differentially affects them (Section~\ref{sec:incidence}). Policy fixed effects $\delta_j$ absorb the average popularity of each policy, and $\mathbf{X}_i$ includes controls for gender, Hispanic ethnicity, race (Black, Asian, American Indian or Alaska Native, multiracial, and other, with White as the base), age group, political party, education, income group, rural status, and EV ownership. Standard errors are clustered at the respondent level to account for the 13 correlated observations per respondent.
+
+Under the self-interest hypothesis, $\beta_k < 0$: respondents should oppose policies that cost them more along dimension $k$. A positive coefficient indicates that respondents support policies against their economic interest along that dimension.
+
+\subsection{Heterogeneity}
+
+We test whether two factors moderate the self-interest relationship. First, we interact the burden variables with an indicator for whether the respondent knew New Mexico's current gas and diesel tax rates before the survey (25\% answered yes). If self-interest alignment reflects ability to compute personal cost, informed respondents should show stronger self-interest effects ($\beta_2^{\text{interaction}} < 0$ for the rural channel). Second, we interact the rural burden with political party indicators to test whether partisanship moderates the geographic dimension.
+
+We also estimate equation~(\ref{eq:main}) separately on four policy category subsamples (traditional, EV-specific, green, and other) to test whether the burden coefficients differ across policy types.
+
+\subsection{Robustness}
+
+We assess robustness along several dimensions. First, we replace the BWS outcome with the 5-point Likert support rating. Second, we progressively add controls to check coefficient stability. Third, we report two-way clustered standard errors at the respondent and policy level following \citet{CameronGelbachMiller2011}, using the decomposition $V_{\text{two-way}} = V_{\text{respondent}} + V_{\text{policy}} - V_{\text{HC}}$, with conservative degrees of freedom equal to the number of policy clusters minus one ($df = 12$).

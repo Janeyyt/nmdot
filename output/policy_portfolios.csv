@@ -1,0 +1,118 @@
+policies,policy_ids,n_policies,total_npv,min_support_pct,avg_bws
+Carbon Offset Fuel Tax + Infrastructure Bonds + Weight-Distance Tax,"(4, 5, 8)",3,683.4145457133918,25.200803212851408,0.5271084337349397
+Green Bonds + Carbon Offset Fuel Tax + Infrastructure Bonds,"(2, 4, 5)",3,660.6893106373768,25.200803212851408,0.5244310575635877
+Emission-Based Reg. Fees + Mileage-Based User Fee,"(1, 13)",2,3586.4170693887163,21.987951807228914,-0.6300200803212852
+Clean Car Tax Credit + EV Electricity Tax + Mileage-Based User Fee,"(3, 9, 13)",3,3196.348121583091,21.987951807228914,0.12784471218206162
+Carbon Offset Fuel Tax + Weight-Distance Tax + Mileage-Based User Fee,"(4, 8, 13)",3,4059.875242449345,21.987951807228914,-0.2566934404283802
+Green Bonds + Mileage-Based User Fee,"(2, 13)",2,3761.3807132660186,21.987951807228914,-0.11897590361445787
+Clean Car Tax Credit + EV Registration Fees + Mileage-Based User Fee,"(3, 12, 13)",3,3210.1974706380165,21.987951807228914,0.06626506024096386
+Clean Car Tax Credit + Delivery Surcharge + Mileage-Based User Fee,"(3, 11, 13)",3,3312.5817305138453,21.987951807228914,-0.34437751004016065
+Clean Car Tax Credit + Express Toll Lanes + Mileage-Based User Fee,"(3, 10, 13)",3,3285.2931051720966,21.987951807228914,-0.32295850066934406
+Clean Car Tax Credit + Weight-Distance Tax + Mileage-Based User Fee,"(3, 8, 13)",3,3361.721852741583,21.987951807228914,0.15629183400267732
+Carbon Offset Fuel Tax + Express Toll Lanes + Mileage-Based User Fee,"(4, 10, 13)",3,3983.4464948798586,21.987951807228914,-0.7359437751004018
+Clean Car Tax Credit + Infrastructure Bonds + Mileage-Based User Fee,"(3, 5, 13)",3,3373.989346441029,21.987951807228914,0.24096385542168672
+Clean Car Tax Credit + Carbon Offset Fuel Tax + Mileage-Based User Fee,"(3, 4, 13)",3,3439.802267895577,21.987951807228914,-0.3350066934404284
+Green Bonds + EV Registration Fees + Mileage-Based User Fee,"(2, 12, 13)",3,3807.5452101157694,21.987951807228914,0.14190093708165996
+Green Bonds + Delivery Surcharge + Mileage-Based User Fee,"(2, 11, 13)",3,3909.9294699915986,21.987951807228914,-0.26874163319946454
+Green Bonds + Express Toll Lanes + Mileage-Based User Fee,"(2, 10, 13)",3,3882.6408446498494,21.987951807228914,-0.24732262382864798
+Carbon Offset Fuel Tax + EV Electricity Tax + Mileage-Based User Fee,"(4, 9, 13)",3,3894.501511290853,21.987951807228914,-0.28514056224899603
+Carbon Offset Fuel Tax + Delivery Surcharge + Mileage-Based User Fee,"(4, 11, 13)",3,4010.7351202216073,21.987951807228914,-0.7573627844712183
+Green Bonds + Weight-Distance Tax + Mileage-Based User Fee,"(2, 8, 13)",3,3959.0695922193363,21.987951807228914,0.2319277108433735
+Weight-Distance Tax + Delivery Surcharge + Mileage-Based User Fee,"(8, 11, 13)",3,3932.6547050676136,21.987951807228914,-0.2660642570281125
+Express Toll Lanes + EV Registration Fees + Mileage-Based User Fee,"(10, 12, 13)",3,3753.841697622298,21.987951807228914,-0.33467202141900937
+Express Toll Lanes + Delivery Surcharge + Mileage-Based User Fee,"(10, 11, 13)",3,3856.2259574981267,21.987951807228914,-0.7453145917001338
+EV Electricity Tax + EV Registration Fees + Mileage-Based User Fee,"(9, 12, 13)",3,3664.8967140332925,21.987951807228914,0.1161311914323963
+EV Electricity Tax + Delivery Surcharge + Mileage-Based User Fee,"(9, 11, 13)",3,3767.2809739091213,21.987951807228914,-0.29451137884872824
+EV Electricity Tax + Express Toll Lanes + Mileage-Based User Fee,"(9, 10, 13)",3,3739.9923485673726,21.987951807228914,-0.27309236947791166
+Weight-Distance Tax + EV Registration Fees + Mileage-Based User Fee,"(8, 12, 13)",3,3830.2704451917843,21.987951807228914,0.144578313253012
+Weight-Distance Tax + Express Toll Lanes + Mileage-Based User Fee,"(8, 10, 13)",3,3905.3660797258644,21.987951807228914,-0.2446452476572959
+Carbon Offset Fuel Tax + EV Registration Fees + Mileage-Based User Fee,"(4, 12, 13)",3,3908.3508603457785,21.987951807228914,-0.34672021419009375
+Weight-Distance Tax + EV Electricity Tax + Mileage-Based User Fee,"(8, 9, 13)",3,3816.4210961368594,21.987951807228914,0.20615796519410975
+Infrastructure Bonds + EV Registration Fees + Mileage-Based User Fee,"(5, 12, 13)",3,3842.5379388912297,21.987951807228914,0.22925033467202138
+Infrastructure Bonds + Delivery Surcharge + Mileage-Based User Fee,"(5, 11, 13)",3,3944.922198767059,21.987951807228914,-0.18139223560910311
+Infrastructure Bonds + Express Toll Lanes + Mileage-Based User Fee,"(5, 10, 13)",3,3917.63357342531,21.987951807228914,-0.15997322623828655
+Infrastructure Bonds + EV Electricity Tax + Mileage-Based User Fee,"(5, 9, 13)",3,3828.688589836305,21.987951807228914,0.29082998661311915
+Infrastructure Bonds + Weight-Distance Tax + Mileage-Based User Fee,"(5, 8, 13)",3,3994.0623209947967,21.987951807228914,0.31927710843373486
+Green Bonds + EV Electricity Tax + Mileage-Based User Fee,"(2, 9, 13)",3,3793.6958610608444,21.987951807228914,0.20348058902275765
+Carbon Offset Fuel Tax + Infrastructure Bonds + Mileage-Based User Fee,"(4, 5, 13)",3,4072.142736148791,21.987951807228914,-0.17202141900937087
+Delivery Surcharge + EV Registration Fees + Mileage-Based User Fee,"(11, 12, 13)",3,3781.1303229640466,21.987951807228914,-0.35609103078982596
+Emission-Based Reg. Fees + EV Registration Fees + Mileage-Based User Fee,"(1, 12, 13)",3,3632.581566238467,21.987951807228914,-0.19879518072289157
+Emission-Based Reg. Fees + Carbon Offset Fuel Tax + Mileage-Based User Fee,"(1, 4, 13)",3,3862.1863634960278,21.987951807228914,-0.6000669344042838
+Emission-Based Reg. Fees + Clean Car Tax Credit + Mileage-Based User Fee,"(1, 3, 13)",3,3164.0329737882657,21.987951807228914,-0.18708165997322623
+Emission-Based Reg. Fees + Green Bonds + Mileage-Based User Fee,"(1, 2, 13)",3,3761.3807132660186,21.987951807228914,-0.11144578313253013
+EV Registration Fees + Mileage-Based User Fee,"(12, 13)",2,3632.581566238467,21.987951807228914,-0.25
+Delivery Surcharge + Mileage-Based User Fee,"(11, 13)",2,3734.965826114296,21.987951807228914,-0.8659638554216867
+Emission-Based Reg. Fees + Weight-Distance Tax + Mileage-Based User Fee,"(1, 8, 13)",3,3784.1059483420336,21.987951807228914,-0.10876840696117807
+Express Toll Lanes + Mileage-Based User Fee,"(10, 13)",2,3707.677200772547,21.987951807228914,-0.8338353413654619
+Emission-Based Reg. Fees + EV Electricity Tax + Mileage-Based User Fee,"(1, 9, 13)",3,3618.7322171835417,21.987951807228914,-0.13721552878179386
+Emission-Based Reg. Fees + Express Toll Lanes + Mileage-Based User Fee,"(1, 10, 13)",3,3707.677200772547,21.987951807228914,-0.5880187416331996
+Emission-Based Reg. Fees + Delivery Surcharge + Mileage-Based User Fee,"(1, 11, 13)",3,3734.965826114296,21.987951807228914,-0.6094377510040161
+Green Bonds + Clean Car Tax Credit + Mileage-Based User Fee,"(2, 3, 13)",3,3338.996617665568,21.987951807228914,0.1536144578313253
+Green Bonds + Carbon Offset Fuel Tax + Mileage-Based User Fee,"(2, 4, 13)",3,4037.1500073733305,21.987951807228914,-0.2593708165997323
+EV Electricity Tax + Mileage-Based User Fee,"(9, 13)",2,3618.7322171835417,21.987951807228914,-0.15763052208835343
+Weight-Distance Tax + Mileage-Based User Fee,"(8, 13)",2,3784.1059483420336,21.987951807228914,-0.11495983935742976
+Green Bonds + Infrastructure Bonds + Mileage-Based User Fee,"(2, 5, 13)",3,3971.3370859187817,21.987951807228914,0.31659973226238286
+Infrastructure Bonds + Mileage-Based User Fee,"(5, 13)",2,3796.3734420414794,21.987951807228914,0.012048192771084265
+Carbon Offset Fuel Tax + Mileage-Based User Fee,"(4, 13)",2,3862.1863634960278,21.987951807228914,-0.8519076305220884
+Clean Car Tax Credit + Mileage-Based User Fee,"(3, 13)",2,3164.0329737882657,21.987951807228914,-0.232429718875502
+Emission-Based Reg. Fees + Infrastructure Bonds + Mileage-Based User Fee,"(1, 5, 13)",3,3796.3734420414794,21.987951807228914,-0.024096385542168752
+Fuel Tax Increase + EV Electricity Tax + Mileage-Based User Fee,"(6, 9, 13)",3,3894.501511290853,20.481927710843372,-0.48527443105756357
+Emission-Based Reg. Fees + Fuel Tax Increase + Mileage-Based User Fee,"(1, 6, 13)",3,3862.1863634960278,20.481927710843372,-0.8002008032128515
+Fuel Tax Increase + Express Toll Lanes + Mileage-Based User Fee,"(6, 10, 13)",3,3983.4464948798586,20.481927710843372,-0.9360776439089692
+Fuel Tax Increase + Delivery Surcharge + Mileage-Based User Fee,"(6, 11, 13)",3,4010.7351202216073,20.481927710843372,-0.9574966532797857
+Fuel Tax Increase + EV Registration Fees + Mileage-Based User Fee,"(6, 12, 13)",3,3908.3508603457785,20.481927710843372,-0.5468540829986613
+Fuel Tax Increase + Weight-Distance Tax + Mileage-Based User Fee,"(6, 8, 13)",3,4059.875242449345,20.481927710843372,-0.45682730923694786
+Fuel Tax Increase + Mileage-Based User Fee,"(6, 13)",2,3862.1863634960278,20.481927710843372,-1.1521084337349397
+Infrastructure Bonds + Fuel Tax Increase + Mileage-Based User Fee,"(5, 6, 13)",3,4072.142736148791,20.481927710843372,-0.37215528781793844
+Green Bonds + Fuel Tax Increase + Mileage-Based User Fee,"(2, 6, 13)",3,4037.1500073733305,20.481927710843372,-0.45950468540829986
+Infrastructure Bonds + Fuel Tax Increase + Weight-Distance Tax,"(5, 6, 8)",3,683.4145457133918,20.481927710843372,0.3269745649263721
+Clean Car Tax Credit + Fuel Tax Increase + Mileage-Based User Fee,"(3, 6, 13)",3,3439.802267895577,20.481927710843372,-0.535140562248996
+Green Bonds + Carbon Offset Fuel Tax + Fuel Tax Increase,"(2, 4, 6)",3,726.5022320919254,20.481927710843372,-0.25167336010709507
+Carbon Offset Fuel Tax + Fuel Tax Increase + Mileage-Based User Fee,"(4, 6, 13)",3,4137.955657603339,20.481927710843372,-0.9481258366800537
+Carbon Offset Fuel Tax + Fuel Tax Increase + Weight-Distance Tax,"(4, 6, 8)",3,749.2274671679404,20.481927710843372,-0.248995983935743
+Carbon Offset Fuel Tax + Fuel Tax Increase + Delivery Surcharge,"(4, 6, 11)",3,700.0873449402025,20.481927710843372,-0.749665327978581
+Green Bonds + Infrastructure Bonds + Fuel Tax Increase,"(2, 5, 6)",3,660.6893106373768,20.481927710843372,0.3242971887550201
+Carbon Offset Fuel Tax + Infrastructure Bonds + Fuel Tax Increase,"(4, 5, 6)",3,761.4949608673858,20.481927710843372,-0.16432396251673365
+Carbon Offset Fuel Tax + Fuel Tax Increase + Express Toll Lanes,"(4, 6, 10)",3,672.7987195984538,20.481927710843372,-0.7282463186077645
+Increased Reg. Fees + Express Toll Lanes + Delivery Surcharge,"(7, 10, 11)",3,667.4818753432462,19.176706827309236,-0.7724230254350736
+Green Bonds + Carbon Offset Fuel Tax + Increased Reg. Fees,"(2, 4, 7)",3,848.4059252184497,19.176706827309236,-0.28647925033467203
+Increased Reg. Fees + Weight-Distance Tax + Express Toll Lanes,"(7, 8, 10)",3,716.6219975709841,19.176706827309236,-0.2717536813922356
+Increased Reg. Fees + Weight-Distance Tax + Delivery Surcharge,"(7, 8, 11)",3,743.9106229127328,19.176706827309236,-0.2931726907630522
+Increased Reg. Fees + Weight-Distance Tax + Mileage-Based User Fee,"(7, 8, 13)",3,4181.77893557587,19.176706827309236,-0.49163319946452483
+Increased Reg. Fees + EV Electricity Tax + Mileage-Based User Fee,"(7, 9, 13)",3,4016.4052044173777,19.176706827309236,-0.5200803212851405
+Increased Reg. Fees + EV Registration Fees + Mileage-Based User Fee,"(7, 12, 13)",3,4030.254553472303,19.176706827309236,-0.5816599732262383
+Increased Reg. Fees + Express Toll Lanes + Mileage-Based User Fee,"(7, 10, 13)",3,4105.350188006383,19.176706827309236,-0.9708835341365463
+Increased Reg. Fees + Delivery Surcharge + Mileage-Based User Fee,"(7, 11, 13)",3,4132.638813348131,19.176706827309236,-0.9923025435073628
+Green Bonds + Infrastructure Bonds + Increased Reg. Fees,"(2, 5, 7)",3,782.5930037639013,19.176706827309236,0.28949129852744315
+Increased Reg. Fees + Mileage-Based User Fee,"(7, 13)",2,3984.0900566225523,19.176706827309236,-1.2043172690763053
+Green Bonds + Fuel Tax Increase + Increased Reg. Fees,"(2, 6, 7)",3,848.4059252184497,19.176706827309236,-0.4866131191432396
+Fuel Tax Increase + Increased Reg. Fees,"(6, 7)",2,673.4422813411472,19.176706827309236,-1.1927710843373494
+Green Bonds + Increased Reg. Fees + Mileage-Based User Fee,"(2, 7, 13)",3,4159.053700499855,19.176706827309236,-0.4943105756358768
+Green Bonds + Increased Reg. Fees + Delivery Surcharge,"(2, 7, 11)",3,721.1853878367178,19.176706827309236,-0.29585006693440424
+Carbon Offset Fuel Tax + Increased Reg. Fees,"(4, 7)",2,673.4422813411472,19.176706827309236,-0.892570281124498
+Green Bonds + Increased Reg. Fees + Express Toll Lanes,"(2, 7, 10)",3,693.8967624949692,19.176706827309236,-0.2744310575635877
+Clean Car Tax Credit + Increased Reg. Fees + Mileage-Based User Fee,"(3, 7, 13)",3,3561.7059610221013,19.176706827309236,-0.5699464524765729
+Carbon Offset Fuel Tax + Increased Reg. Fees + Express Toll Lanes,"(4, 7, 10)",3,794.7024127249781,19.176706827309236,-0.7630522088353414
+Fuel Tax Increase + Increased Reg. Fees + Mileage-Based User Fee,"(6, 7, 13)",3,4259.859350729864,19.176706827309236,-1.1830655957161982
+Infrastructure Bonds + Increased Reg. Fees + Express Toll Lanes,"(5, 7, 10)",3,728.8894912704295,19.176706827309236,-0.18708165997322626
+Carbon Offset Fuel Tax + Increased Reg. Fees + EV Registration Fees,"(4, 7, 12)",3,719.606778190898,19.176706827309236,-0.37382864792503345
+Carbon Offset Fuel Tax + Increased Reg. Fees + Mileage-Based User Fee,"(4, 7, 13)",3,4259.859350729864,19.176706827309236,-0.9829317269076304
+Carbon Offset Fuel Tax + Increased Reg. Fees + EV Electricity Tax,"(4, 7, 9)",3,705.7574291359728,19.176706827309236,-0.31224899598393574
+Emission-Based Reg. Fees + Fuel Tax Increase + Increased Reg. Fees,"(1, 6, 7)",3,673.4422813411472,19.176706827309236,-0.8273092369477911
+Carbon Offset Fuel Tax + Increased Reg. Fees + Weight-Distance Tax,"(4, 7, 8)",3,871.1311602944647,19.176706827309236,-0.28380187416332
+Emission-Based Reg. Fees + Carbon Offset Fuel Tax + Increased Reg. Fees,"(1, 4, 7)",3,673.4422813411472,19.176706827309236,-0.6271753681392235
+Infrastructure Bonds + Fuel Tax Increase + Increased Reg. Fees,"(5, 6, 7)",3,883.3986539939102,19.176706827309236,-0.3992637215528782
+Green Bonds + Increased Reg. Fees + Weight-Distance Tax,"(2, 7, 8)",3,770.3255100644558,19.176706827309236,0.20481927710843373
+Infrastructure Bonds + Increased Reg. Fees + Weight-Distance Tax,"(5, 7, 8)",3,805.3182388399163,19.176706827309236,0.29216867469879515
+Infrastructure Bonds + Increased Reg. Fees + Delivery Surcharge,"(5, 7, 11)",3,756.1781166121784,19.176706827309236,-0.20850066934404285
+Fuel Tax Increase + Increased Reg. Fees + EV Registration Fees,"(6, 7, 12)",3,719.606778190898,19.176706827309236,-0.573962516733601
+Infrastructure Bonds + Increased Reg. Fees + EV Registration Fees,"(5, 7, 12)",3,653.7938567363494,19.176706827309236,0.20214190093708165
+Infrastructure Bonds + Increased Reg. Fees + Mileage-Based User Fee,"(5, 7, 13)",3,4194.046429275315,19.176706827309236,-0.4069611780455154
+Carbon Offset Fuel Tax + Fuel Tax Increase + Increased Reg. Fees,"(4, 6, 7)",3,949.2115754484587,19.176706827309236,-0.9752342704149933
+Emission-Based Reg. Fees + Increased Reg. Fees + Mileage-Based User Fee,"(1, 7, 13)",3,3984.0900566225523,19.176706827309236,-0.8350066934404284
+Carbon Offset Fuel Tax + Infrastructure Bonds + Increased Reg. Fees,"(4, 5, 7)",3,883.3986539939102,19.176706827309236,-0.1991298527443106
+Fuel Tax Increase + Increased Reg. Fees + Weight-Distance Tax,"(6, 7, 8)",3,871.1311602944647,19.176706827309236,-0.4839357429718875
+Fuel Tax Increase + Increased Reg. Fees + EV Electricity Tax,"(6, 7, 9)",3,705.7574291359728,19.176706827309236,-0.5123828647925034
+Fuel Tax Increase + Increased Reg. Fees + Express Toll Lanes,"(6, 7, 10)",3,794.7024127249781,19.176706827309236,-0.963186077643909
+Carbon Offset Fuel Tax + Increased Reg. Fees + Delivery Surcharge,"(4, 7, 11)",3,821.9910380667268,19.176706827309236,-0.784471218206158
+Fuel Tax Increase + Increased Reg. Fees + Delivery Surcharge,"(6, 7, 11)",3,821.9910380667268,19.176706827309236,-0.9846050870147255

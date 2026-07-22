@@ -1,0 +1,40 @@
+Comparison,Policy,Incidence,Group Mean,Contrast Mean,Diff,t,p,Self-Interest Aligned
+Low vs High Income,Emission Reg.,-0.5,-0.078,-0.094,0.016,0.118,0.906,NO
+Low vs High Income,Green Bonds,0.0,0.982,0.906,0.076,0.516,0.606,YES
+Low vs High Income,Clean Car Credit,-0.5,0.76,0.479,0.281,1.908,0.057,NO
+Low vs High Income,Carbon Fuel Tax,-1.0,-0.349,-0.706,0.357,2.858,0.004,NO
+Low vs High Income,Infra. Bonds,0.0,1.273,1.14,0.134,0.927,0.355,YES
+Low vs High Income,Fuel Tax,-1.0,-1.133,-1.226,0.094,0.692,0.489,NO
+Low vs High Income,Inc. Reg. Fees,-0.75,-1.292,-1.215,-0.077,-0.523,0.601,YES
+Low vs High Income,Weight-Dist.,-0.25,1.06,0.838,0.222,1.575,0.116,NO
+Low vs High Income,EV Elec. Tax,0.5,0.669,1.075,-0.406,-2.805,0.005,NO
+Low vs High Income,Toll Lanes,-0.25,-0.641,-0.389,-0.252,-1.273,0.203,YES
+Low vs High Income,Delivery Fee,-0.25,-0.518,-0.536,0.018,0.13,0.897,NO
+Low vs High Income,EV Reg. Fees,0.5,0.492,0.83,-0.338,-2.235,0.026,NO
+Low vs High Income,Mileage Fee,-0.5,-1.227,-1.102,-0.125,-0.744,0.457,YES
+Rural vs Urban,Emission Reg.,-0.5,-0.051,-0.121,0.071,0.636,0.525,NO
+Rural vs Urban,Green Bonds,-0.5,0.924,0.927,-0.003,-0.025,0.98,YES
+Rural vs Urban,Clean Car Credit,-0.25,0.723,0.685,0.038,0.314,0.753,NO
+Rural vs Urban,Carbon Fuel Tax,-1.0,-0.438,-0.597,0.159,1.538,0.124,NO
+Rural vs Urban,Infra. Bonds,0.5,1.121,1.224,-0.103,-0.845,0.398,NO
+Rural vs Urban,Fuel Tax,-0.75,-1.028,-1.202,0.174,1.529,0.127,NO
+Rural vs Urban,Inc. Reg. Fees,0.0,-1.198,-1.271,0.073,0.614,0.539,YES
+Rural vs Urban,Weight-Dist.,-0.25,0.958,0.921,0.037,0.311,0.756,NO
+Rural vs Urban,EV Elec. Tax,0.0,0.78,0.886,-0.107,-0.864,0.388,YES
+Rural vs Urban,Toll Lanes,0.25,-0.726,-0.382,-0.344,-2.128,0.034,NO
+Rural vs Urban,Delivery Fee,0.0,-0.545,-0.581,0.036,0.321,0.749,YES
+Rural vs Urban,EV Reg. Fees,0.0,0.565,0.718,-0.153,-1.214,0.225,YES
+Rural vs Urban,Mileage Fee,-1.0,-1.085,-1.207,0.122,0.878,0.38,NO
+EV Owner vs Non-Owner,Emission Reg.,1.0,-0.085,-0.097,0.012,0.055,0.956,YES
+EV Owner vs Non-Owner,Green Bonds,0.0,0.746,0.937,-0.191,-0.778,0.437,YES
+EV Owner vs Non-Owner,Clean Car Credit,1.0,0.627,0.703,-0.076,-0.312,0.755,NO
+EV Owner vs Non-Owner,Carbon Fuel Tax,1.0,-0.915,-0.517,-0.399,-1.907,0.057,NO
+EV Owner vs Non-Owner,Infra. Bonds,0.0,0.814,1.211,-0.398,-1.614,0.107,YES
+EV Owner vs Non-Owner,Fuel Tax,1.0,-1.237,-1.134,-0.103,-0.444,0.657,NO
+EV Owner vs Non-Owner,Inc. Reg. Fees,0.0,-1.034,-1.258,0.224,0.928,0.354,YES
+EV Owner vs Non-Owner,Weight-Dist.,0.0,0.881,0.937,-0.056,-0.23,0.818,YES
+EV Owner vs Non-Owner,EV Elec. Tax,-1.0,1.017,0.838,0.179,0.716,0.474,NO
+EV Owner vs Non-Owner,Toll Lanes,0.0,-0.322,-0.515,0.193,0.588,0.556,YES
+EV Owner vs Non-Owner,Delivery Fee,0.0,-0.39,-0.58,0.19,0.838,0.402,YES
+EV Owner vs Non-Owner,EV Reg. Fees,-1.0,0.763,0.657,0.105,0.412,0.681,NO
+EV Owner vs Non-Owner,Mileage Fee,-0.5,-0.864,-1.182,0.318,1.126,0.261,NO

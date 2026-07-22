@@ -1,0 +1,54 @@
+\section{Distributional Incidence Construction}
+\label{sec:incidence}
+
+We estimate the distributional burden of each policy along three dimensions: household income, urban/rural geography, and EV ownership. These dimensions are chosen because the 13 surveyed policies create differential burdens along these axes by design. Fuel taxes and mileage fees cost more as a share of low-income budgets and impose greater absolute costs on rural households who drive longer distances. EV-specific policies (registration fees, electricity taxes, clean car credits) affect only current or prospective EV owners, who are disproportionately high-income. We construct separate burden variables for each dimension and allow the regression to estimate independent coefficients, rather than imposing equal weights across channels that differ in economic scale and measurement approach.
+
+\subsection{Microsimulation Approach}
+
+Following \citet{Metcalf2023} and \citet{GlaeserGorbackPoterba2023}, we microsimulate the annual dollar cost of each policy for each household in the NHTS Mountain Division sample \citep{NHTS2022}. For each household, we observe annual VMT, number of vehicles, vehicle age, fuel type, household income, and urban/rural status. We compute the annual cost of each policy using the formulas in Table~\ref{tab:cost_formulas}. For fuel-based policies, the cost equals annual VMT divided by estimated fuel economy (proxied from vehicle age using fleet average depreciation schedules) multiplied by the per-gallon tax rate. For mileage-based policies, the cost is VMT times the per-mile rate. Registration fee changes are flat per vehicle. The weight-distance tax operates through consumer price pass-through, estimated at \$50 per household from a 20\% rate increase. Express toll lanes apply only to urban households, as rural highways are not typically congested enough to support tolled express lanes. Green bonds and infrastructure bonds impose zero direct household cost.
+
+\begin{table}[H]
+\centering
+\caption{Cost formulas for microsimulation}
+\label{tab:cost_formulas}
+\footnotesize
+\input{tables/tab_cost_formulas}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} Annual cost per household computed from 2022 NHTS Mountain Division data (304 households, 605 vehicles). MPG estimated from vehicle age using fleet average depreciation. EV-specific policies are not microsimulated because the NHTS sample contains only 3 EVs; their burden is constructed from the survey (Section~\ref{sec:ev_burden}).
+\end{minipage}
+\end{table}
+
+We then express each household's cost as a percentage of income (using midpoints of \$22,500, \$55,000, \$112,500, and \$200,000 for the four income groups) and aggregate across households within each income group and urban/rural cell. We report medians rather than means for this aggregation step.\footnote{The lowest income group ($<$\$35,000) contains five vehicles reporting over 100,000 annual miles, likely reflecting commercial use. These outliers inflate the cell mean VMT from 3,000 miles (the median) to 20,771 miles. Medians produce a monotonic pattern across income groups: 3,000, 4,500, 7,000, and 7,200 annual miles from lowest to highest income.} These cell-level median costs form the basis for the three burden variables described below.
+
+\subsection{Income Burden}
+
+For each policy with nonzero household cost, we compute the median cost as a percentage of income for each of four income groups: $<$\$35,000, \$35,000 to \$75,000, \$75,000 to \$150,000, and \$150,000 and above. The median costs are then linearly rescaled to $[-1, +1]$ within each policy, with the most-burdened group receiving $+1$ and the least-burdened receiving $-1$. Policies without income variation (green bonds, infrastructure bonds, and the three EV-specific policies handled through the EV channel) are assigned zero income burden. These zero-burden observations serve as the baseline in the regression: if self-interest operates, respondents should support zero-burden policies equally across income groups, and the income burden coefficient captures the deviation from this baseline for policies that create differential costs.
+
+Table~\ref{tab:burden_normalized} reports the normalized burden scores used in the regression, and Appendix Table~\ref{tab:burden_raw} reports the underlying raw costs. All eight microsimulated policies are regressive: the lowest income group bears the highest cost share for every policy. The mileage-based user fee imposes the largest burden on low-income households (0.56\% of income at the median) and the emission-based registration fee adjustment falls almost entirely on low-income households because their vehicles are, at a median age of 18 years, nine years older than the fleet median.
+
+\begin{table}[H]
+\centering
+\caption{Normalized distributional burden scores}
+\label{tab:burden_normalized}
+\footnotesize
+\input{tables/tab_burden_normalized}
+\begin{minipage}{0.95\textwidth}
+\vspace{0.5em}
+\footnotesize \textit{Notes.} All scores capture relative burden: $+1$ = most burdened, $-1$ = least burdened, 0 = no differential. Income burden is normalized to $[-1, +1]$ within each policy from microsimulated costs. Rural burden: $+1$ = this group bears more cost, $-1$ = bears less. EV burden is assigned to three groups: owners ($n = 61$), intenders ($n = 273$), and no-EV ($n = 690$). Intender scores reflect partial future exposure to EV-related costs or benefits. Raw microsimulated costs are reported in Appendix Table~\ref{tab:burden_raw}.
+\end{minipage}
+\end{table}
+
+\subsection{Rural Burden}
+
+For each policy, we compute the median cost for urban and rural households separately, pooling across income groups (Appendix Table~\ref{tab:burden_raw}). The rural burden variable takes the value $+1$ for the geographic group that bears higher cost and $-1$ for the other. Policies with no urban/rural cost differential (increased registration fees, weight-distance tax, and the five policies without microsimulated costs) are assigned zero rural burden.
+
+Four of the eight microsimulated policies show higher costs for rural households: fuel tax, carbon offset fuel tax, mileage fee, and emission-based registration fees (rural households drive more and own older vehicles). Two policies show higher costs for urban households: express toll lanes (rural highways lack sufficient congestion to support tolled lanes) and the delivery surcharge (urban households receive more deliveries). The remaining two (increased registration fees and weight-distance tax) show no geographic differential.
+
+\subsection{EV Burden}
+
+EV-specific policies cannot be reliably microsimulated because the NHTS Mountain Division sample contains only three EVs. Instead, we construct the EV burden from the survey itself by classifying respondents into three groups based on their EV ownership plans: EV owners (``I already own or lease an EV,'' $n = 61$), EV intenders (``Yes, within the next 5 years'' or ``Yes, but not within the next 5 years,'' $n = 273$), and no-EV respondents (``unsure'' or ``no plans,'' $n = 690$).\label{sec:ev_burden}
+
+For each EV-relevant policy, we first estimate the annual dollar cost for each group (Appendix Table~\ref{tab:burden_raw}), then normalize to $[-1, +1]$ within each policy using the same rescaling applied to the income channel (Table~\ref{tab:burden_normalized}). For example, the EV registration fee costs owners \$100/yr, intenders \$50/yr (reflecting eventual adoption), and no-EV respondents \$0. After normalization, owners receive $+1$, intenders receive approximately $0$, and no-EV respondents receive $-1$. The clean car tax credit is distinctive: it primarily benefits prospective purchasers (\$3,000 for intenders), so intenders receive $-1$, while both owners and no-EV respondents receive $+1$. The mileage-based user fee charges all vehicles per mile regardless of fuel type, so all three groups receive $0$.
+
+Policies where EV ownership is irrelevant to cost (increased registration fees, weight-distance tax, toll lanes, delivery surcharge, both bond types) are assigned zero EV burden for all groups. This approach produces nonzero EV burden values for 32.6\% of the sample (owners plus intenders), compared to 6.0\% with a binary EV owner indicator.
